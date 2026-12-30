@@ -29,10 +29,10 @@
 | 21 | Лузин Александр Сергеевич | student21 | [Код](https://github.com/zazzzaz/integration) | 5 | 4 | 4 | [student21](students/student21.md) | Не выявлен |
 | 22 | Маклаков Артём Алексеевич | student22 |  |  |  |  | [student22](students/student22.md) | Не проверено |
 | 23 | Маметов Игорь Анатольевич | student23 | [Код](https://github.com/Igor228717/Integracia) | 5 | 4 | 2 | [student23](students/student23.md) | Плагиат · [A](plagiarism.md#a), [B](plagiarism.md#b) |
-| 24 | Медведев Федор Евгеньевич | student24 | [Код](https://github.com/frontmany/Integration) | 5 | 5 | 2 | [student24](students/student24.md) | Плагиат · [C](plagiarism.md#c) |
+| 24 | Медведев Федор Евгеньевич | student24 | [Код](https://github.com/frontmany/Integration) | 5 | 5 | 5 | [student24](students/student24.md) | **Оригинал** — код использован в других работах · [C](plagiarism.md#c), [D](plagiarism.md#d) |
 | 25 | Метелягин Михаил Александрович | student25 | [Код](https://github.com/mmagistra/integration) | 5 | 5 | 5 | [student25](students/student25.md) | Есть подозрения на списывание · [N](plagiarism.md#n) |
 | 26 | Морозов Артём Владимирович | student26 | [Код](https://github.com/johncaston1k/IntegrationStudent26) | 5 | 4 | 2 | [student26](students/student26.md) | Плагиат · [A](plagiarism.md#a), [B](plagiarism.md#b) |
-| 27 | Мощенко Кирилл Александрович | student27 | [Код](https://github.com/sshvch/stock-bridge-camel-student27) | 5 | 4 | 2 | [student27](students/student27.md) | Плагиат · [A](plagiarism.md#a), [B](plagiarism.md#b) |
+| 27 | Мощенко Кирилл Александрович | student27 | [Код](https://github.com/sshvch/stock-bridge-camel-student27) | 5 | 4 | 4 | [student27](students/student27.md) | **Вероятный оригинал** — самая ранняя версия общего кода · [A](plagiarism.md#a), [B](plagiarism.md#b) |
 | 28 | Мясников Иван Сергеевич | student28 | [Код](https://github.com/dydyvany11-max/warehouse-integration-student28) | 5 | 4 | 4 | [student28](students/student28.md) | Есть подозрения на списывание · [M](plagiarism.md#m) |
 | 29 | Нурдинов Наби Махаматович | student29 | [Код](https://github.com/yaanabi/integration-lab) | 5 | 5 | 5 | [student29](students/student29.md) | Есть подозрения на списывание · [I](plagiarism.md#i), [L](plagiarism.md#l) |
 | 30 | Обухова Алиса Алексеевна | student30 | [Код](https://github.com/kklisssy/integration-obukhova) | 5 | 5 | 5 | [student30](students/student30.md) | Есть подозрения на списывание · [H](plagiarism.md#h), [L](plagiarism.md#l) |
@@ -59,7 +59,7 @@
 | --- | --- |
 | Оценка за задание | Результат автоматической проверки отчёта в Report API. Учитываются полнота истории за два периода и точность данных. |
 | Проверка кода | Оценка реализации обоих потоков, использования интеграционной платформы и качества обработки данных. |
-| Итоговая оценка | Минимум двух оценок. При подтверждённом преподавателем плагиате все участники соответствующего случая получают 2. |
+| Итоговая оценка | Минимум двух оценок. За подтверждённый плагиат преподаватель выставляет 2. После проверки истории GitHub отметка снята у Мощенко (A и B, итог 4) и Медведева (C и D, итог 5). |
 
 Пустая итоговая оценка означает, что проверка отложена. Причина указана в индивидуальном файле.
 

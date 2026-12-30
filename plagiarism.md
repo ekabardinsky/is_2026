@@ -2,16 +2,16 @@
 
 [Ведомость](students.md) · 39 доступных работ · 741 пара · 30 декабря 2026 года
 
-Проценты в колонке «Уверенность» — экспертная оценка вероятности заимствования, а не измеренная доля совпавших строк или статистическая вероятность. Совпадение исходников проверяется отдельно от вывода об авторстве. История Git и сведения о разрешённых шаблонах недоступны. Направление заимствования не определялось.
+Проценты в колонке «Уверенность» — экспертная оценка вероятности заимствования, а не измеренная доля совпавших строк или статистическая вероятность. Совпадение исходников проверяется отдельно от вывода об авторстве. Для случаев A–D дополнительно сопоставлены ранние версии семи работ на GitHub. В A и B самая ранняя версия найдена у Кирилла Мощенко. В C и D преподаватель признал Федора Медведева автором оригинала.
 
-Преподаватель подтвердил плагиат в случаях A–E. Девять участников получили итоговую 2. В случаях F–O отмечены подозрения на списывание без снижения оценки. Участие в разных случаях не переносит решение с одной пары на другую.
+Преподаватель подтвердил плагиат в случаях A–E. Семь участников получили итоговую 2. В случаях F–O отмечены подозрения на списывание без снижения оценки. Участие в разных случаях не переносит решение с одной пары на другую.
 
 | Случай | studentId | Уверенность | Статус |
 | --- | --- | ---: | --- |
-| [A](#a) | [23](students/student23.md), [26](students/student26.md), [27](students/student27.md) | 99% | Подтверждено преподавателем по критерию полного совпадения |
-| [B](#b) | [9](students/student9.md), [23](students/student23.md), [26](students/student26.md), [27](students/student27.md) | 99% | Плагиат подтверждён преподавателем |
-| [C](#c) | [5](students/student5.md), [24](students/student24.md) | 95% | Плагиат подтверждён преподавателем |
-| [D](#d) | [5](students/student5.md), [15](students/student15.md) | 90% | Плагиат подтверждён преподавателем |
+| [A](#a) | [23](students/student23.md), [26](students/student26.md), [27](students/student27.md) | 99% | Маметов и Морозов — 2. Мощенко — 4, отметка снята |
+| [B](#b) | [9](students/student9.md), [23](students/student23.md), [26](students/student26.md), [27](students/student27.md) | 99% | Егоров, Маметов и Морозов — 2. Мощенко — 4, отметка снята |
+| [C](#c) | [5](students/student5.md), [24](students/student24.md) | 95% | Бикбаева — 2. Медведев — автор оригинала, итог 5 |
+| [D](#d) | [5](students/student5.md), [15](students/student15.md) | 90% | Бикбаева и Калугина — 2. Автор оригинала — Медведев |
 | [E](#e) | [1](students/student1.md), [40](students/student40.md) | 70% | Плагиат подтверждён преподавателем |
 | [F](#f) | [32](students/student32.md), [33](students/student33.md) | 45% | Есть подозрения на списывание |
 | [G](#g) | [6](students/student6.md), [7](students/student7.md) | 40% | Есть подозрения на списывание |
@@ -36,7 +36,13 @@
 
 ## A
 
-**99% · Подтверждено преподавателем по критерию полного совпадения** · [23](students/student23.md), [26](students/student26.md), [27](students/student27.md)
+**99% · Полное совпадение кода** · [23](students/student23.md), [26](students/student26.md), [27](students/student27.md)
+
+**Самая ранняя версия в группе — у Кирилла Мощенко (student27).** В случаях A и B отметка о плагиате у него снята. Итог Мощенко — 4, Маметова и Морозова — 2.
+
+9 декабря 2026 года в 08:20 UTC в [первом коммите Мощенко](https://github.com/sshvch/stock-bridge-camel-student27/commit/ce04237d3) уже были все пять Java-файлов. В 09:21 UTC [Маметов добавил](https://github.com/Igor228717/Integracia/commit/2de07e5e9) те же пять файлов без изменений. [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1) 16 декабря.
+
+Первый коммит Маметова совпадает по Java-коду с версией Мощенко до [смены адреса API](https://github.com/sshvch/stock-bridge-camel-student27/commit/83bef0e18) в 08:35 UTC. Мощенко создал репозиторий на GitHub в 08:40 UTC. В обоих первых коммитах проект уже готов. По этим данным можно установить порядок коммитов, но нельзя доказать единоличное авторство или выяснить, кто кому передал код.
 
 Все пять Java-файлов побайтно идентичны, включая оба маршрута Camel, клиент API, работу с БД и демонстрационный сервер. Совпадают также pom.xml, Dockerfile и compose.yaml. Отличия ограничены README, .env.example и у 27 ещё .gitignore.
 
@@ -46,9 +52,13 @@
 
 ## B
 
-**99% · Плагиат подтверждён преподавателем** · [9](students/student9.md), [23](students/student23.md), [26](students/student26.md), [27](students/student27.md)
+**99% · Совпадение исходной версии** · [9](students/student9.md), [23](students/student23.md), [26](students/student26.md), [27](students/student27.md)
 
-У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии. По решению преподавателя итоговая оценка у всех четырёх участников — 2.
+**Самая ранняя версия общего кода — у Кирилла Мощенко (student27), 9 декабря.** Подробная хронология приведена в [случае A](#a). У Мощенко отметка снята, итог — 4. У Егорова, Маметова и Морозова итог — 2.
+
+16 декабря в 15:53 UTC [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1). В 16:54 UTC [Егоров загрузил](https://github.com/patrioooot/system-integration/commit/8970abbf8) побайтно совпадающие пять Java-файлов, Dockerfile, compose.yaml и pom.xml. [24 декабря](https://github.com/patrioooot/system-integration/commit/90e05294a) Егоров добавил восстановление данных. Ниже сопоставлены итоговые версии.
+
+У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии.
 
 - student9 — [Main.java, стр. 43](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Inventory.java#L128)
 - student23 — [Main.java, стр. 43](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L128)
@@ -57,7 +67,11 @@
 
 ## C
 
-**95% · Плагиат подтверждён преподавателем** · [5](students/student5.md), [24](students/student24.md)
+**95% · Решение по случаю C** · [5](students/student5.md), [24](students/student24.md)
+
+**Оригинал принадлежит Федору Медведеву (student24).** Преподаватель пересмотрел решение по истории GitHub. Итог Медведева — 5, Бикбаевой — 2.
+
+Версия Медведева от [4 октября](https://github.com/frontmany/Integration/commit/bf358c7b) и [первая версия Бикбаевой от 19 октября](https://github.com/nadia-bikbaeva/integration-n/commit/c3167c56) содержат два полностью идентичных блока JavaScript для синхронизации и формирования CSV. Совпадают также идентификатор процесса, `versionId` и UUID всех 13 узлов. [16 декабря](https://github.com/frontmany/Integration/commit/30a98030) Медведев переработал синхронизацию. Этим объясняются отличия в итоговых версиях.
 
 **Расположение узлов.** У 5 и 24 совпадают 13 позиций, включая два старта в (−448, 0) и (−448, 200). На девяти позициях совпадают тип узла и операция. Особенно существенно совпадение UUID всех 13 узлов, которое нельзя объяснить шагом сетки.
 
@@ -69,6 +83,8 @@
 ## D
 
 **Плагиат подтверждён преподавателем · Итог у обоих — 2** · [5](students/student5.md), [15](students/student15.md)
+
+**Автор исходного кода обоих блоков JavaScript — Федор Медведев (student24).** Код из его версии от [4 октября](https://github.com/frontmany/Integration/commit/bf358c7b) сохранился у Бикбаевой без изменений. В [первой версии Калугиной от 21 ноября](https://github.com/Rinaze/IS/commit/b2cc798a) уже есть сходные блоки. По истории GitHub нельзя установить, из какого репозитория Калугина получила код.
 
 [Посмотреть исходный код рядом с подсветкой отличий](case-D.html)
 

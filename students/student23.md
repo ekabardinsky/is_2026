@@ -28,7 +28,13 @@
 
 ### Случай A
 
-**99% · Подтверждено преподавателем по критерию полного совпадения** · [23](student23.md), [26](student26.md), [27](student27.md)
+**99% · Полное совпадение кода** · [23](student23.md), [26](student26.md), [27](student27.md)
+
+**Самая ранняя версия в группе — у Кирилла Мощенко (student27).** В случаях A и B отметка о плагиате у него снята. Итог Мощенко — 4, Маметова и Морозова — 2.
+
+9 декабря 2026 года в 08:20 UTC в [первом коммите Мощенко](https://github.com/sshvch/stock-bridge-camel-student27/commit/ce04237d3) уже были все пять Java-файлов. В 09:21 UTC [Маметов добавил](https://github.com/Igor228717/Integracia/commit/2de07e5e9) те же пять файлов без изменений. [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1) 16 декабря.
+
+Первый коммит Маметова совпадает по Java-коду с версией Мощенко до [смены адреса API](https://github.com/sshvch/stock-bridge-camel-student27/commit/83bef0e18) в 08:35 UTC. Мощенко создал репозиторий на GitHub в 08:40 UTC. В обоих первых коммитах проект уже готов. По этим данным можно установить порядок коммитов, но нельзя доказать единоличное авторство или выяснить, кто кому передал код.
 
 Все пять Java-файлов побайтно идентичны, включая оба маршрута Camel, клиент API, работу с БД и демонстрационный сервер. Совпадают также pom.xml, Dockerfile и compose.yaml. Отличия ограничены README, .env.example и у 27 ещё .gitignore.
 
@@ -38,9 +44,13 @@
 
 ### Случай B
 
-**99% · Плагиат подтверждён преподавателем** · [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
+**99% · Совпадение исходной версии** · [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
 
-У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии. По решению преподавателя итоговая оценка у всех четырёх участников — 2.
+**Самая ранняя версия общего кода — у Кирилла Мощенко (student27), 9 декабря.** Подробная хронология приведена в [случае A](../plagiarism.md#a). У Мощенко отметка снята, итог — 4. У Егорова, Маметова и Морозова итог — 2.
+
+16 декабря в 15:53 UTC [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1). В 16:54 UTC [Егоров загрузил](https://github.com/patrioooot/system-integration/commit/8970abbf8) побайтно совпадающие пять Java-файлов, Dockerfile, compose.yaml и pom.xml. [24 декабря](https://github.com/patrioooot/system-integration/commit/90e05294a) Егоров добавил восстановление данных. Ниже сопоставлены итоговые версии.
+
+У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии.
 
 - student9 — [Main.java, стр. 43](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Inventory.java#L128)
 - student23 — [Main.java, стр. 43](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L128)
