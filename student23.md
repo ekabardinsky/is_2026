@@ -20,11 +20,11 @@
 - `Inventory.java` — [27](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L27) · [51](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L51) · [78](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L78)
 - `CourseApi.java` — [49](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/CourseApi.java#L49) · [72](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/CourseApi.java#L72)
 
-**Итоговая оценка снижена до 2 по решению преподавателя за полное совпадение кода в группе A. Оценка реализации остаётся 4.**
+**Итоговая оценка снижена до 2 по решению преподавателя за полное совпадение кода в случаях A и B. Оценка реализации остаётся 4.**
 
 ## Сходство с другими работами
 
-[Методика и все случаи](plagiarism.md). Проценты отражают экспертную уверенность в заимствовании. Открытые случаи не меняют оценку.
+[Методика и все случаи](plagiarism.md). Проценты отражают экспертную уверенность в заимствовании. Подозрения без подтверждения не влияют на оценку.
 
 ### Случай A
 
@@ -38,9 +38,9 @@
 
 ### Случай B
 
-**99% · На рассмотрении** · [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
+**99% · Плагиат подтверждён преподавателем** · [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
 
-У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии. Решение требуется только по 9.
+У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии. По решению преподавателя итоговая оценка у всех четырёх участников — 2.
 
 - student9 — [Main.java, стр. 43](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Inventory.java#L128)
 - student23 — [Main.java, стр. 43](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L128)
@@ -49,7 +49,7 @@
 
 ### Случай M
 
-**15% · На рассмотрении** · [28](student28.md), [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
+**15% · Есть подозрения на списывание** · [28](student28.md), [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
 
 В Spare.parse и Part.from совпадает порядок проверок quantity, вызовы text и порядок полей. У 28 дополнительно проверяются тип, статус, цена и дата, иначе устроены маршруты, хранилище и тесты. Совпадение с группой A и 9 ограничено типовым разбором данных.
 
