@@ -1,0 +1,215 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Случай D · Сравнение кода</title>
+<style>body{font:16px/1.5 system-ui;color:#172c40;margin:2% auto;padding:0 2%;max-width:1500px}h1{line-height:1.2}a{color:#075d83}header,section{display:grid;grid-template-columns:1fr 1fr}header{position:sticky;top:0;background:#16334b;color:white;z-index:1}header>*{padding:12px}section{border-bottom:1px solid #cddce6}article{min-width:0;padding:10px 0;background:#f6f9fc}article+article{border-left:2px solid #cddce6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 monospace;margin:0 8px 0 3.3em;position:relative}i{position:absolute;left:-3em;color:#617789;font-style:normal}mark{background:#ffdf99}h3{font-size:16px;margin-bottom:5px}p{max-width:95ch}@media print{section{break-inside:avoid}header{position:static}}</style>
+<a href="plagiarism.md#d">Реестр совпадений</a><h1>Случай D · Сравнение двух процессов n8n</h1>
+<p>Оба блока JavaScript приведены полностью. Номера строк отсчитываются от начала каждого блока в JSON. <mark>Цветом</mark> выделены различия в словах и знаках внутри сопоставленных фрагментов. Пробелы и переносы сохранены, но при подсветке не учитываются.</p>
+<p>Обратите внимание на порядок семи сравнений, проверку возврата детали через is_deleted и второй цикл по локальной базе. В обоих вариантах неполная выгрузка может привести к ошибочной пометке позиций как удалённых.</p>
+<header><b>5 · Бикбаева Надия</b><b>15 · Калугина Арина</b></header>
+<h2>1. Синхронизация · workflow.json L122 и Is_ar.json L132</h2>
+<h3>Чтение и фильтрация</h3><section>
+<article>
+<pre><i>1</i><mark>/</mark><mark>/</mark> <mark>Сравнение</mark> <mark>данных</mark> <mark>CMS</mark> <mark>с</mark> <mark>БД</mark> <mark>исторических</mark> <mark>данных</mark><mark>.</mark></pre>
+<pre><i>2</i><mark>/</mark><mark>/</mark> <mark>Результат</mark><mark>:</mark> <mark>какие</mark> <mark>детали</mark> <mark>добавить</mark><mark>,</mark> <mark>какие</mark> <mark>обновить</mark><mark>,</mark> <mark>какие</mark> <mark>пометить</mark> <mark>удалёнными</mark><mark>.</mark></pre>
+<pre><i>3</i>const <mark>cmsItems</mark> = $(&#x27;<mark>Get</mark> CMS <mark>Spares</mark>&#x27;).all()</pre>
+<pre><i>4</i>  .map(<mark>item</mark> =&gt; <mark>item</mark>.json)</pre>
+<pre><i>5</i>  .filter(<mark>item</mark> =&gt; <mark>item</mark>.spareCode);</pre>
+<pre><i>6</i> </pre>
+<pre><i>7</i><mark>/</mark><mark>/</mark> <mark>При</mark> <mark>пустой</mark> <mark>таблице</mark> <mark>Postgres</mark> <mark>нода</mark> <mark>отдаёт</mark> <mark>один</mark> <mark>пустой</mark> <mark>item</mark> <mark>(</mark><mark>alwaysOutputData</mark><mark>)</mark></pre>
+<pre><i>8</i>const <mark>dbItems</mark> = $(&#x27;<mark>Get</mark> <mark>DB</mark> <mark>Spares</mark>&#x27;).all()</pre>
+<pre><i>9</i>  .map(<mark>item</mark> =&gt; <mark>item</mark>.json)</pre>
+<pre><i>10</i>  .filter(<mark>item</mark> =&gt; <mark>item</mark>.id);</pre>
+<pre><i>11</i> </pre>
+</article>
+<article>
+<pre><i>1</i>const <mark>remoteData</mark> = $(&#x27;CMS&#x27;).all().map(<mark>i</mark> =&gt; <mark>i</mark>.json).filter(<mark>i</mark> =&gt; <mark>i</mark>.spareCode);</pre>
+<pre><i>2</i>const <mark>localData</mark> = $(&#x27;<mark>Чтение</mark> <mark>БД</mark>&#x27;).all().map(<mark>i</mark> =&gt; <mark>i</mark>.json).filter(<mark>i</mark> =&gt; <mark>i</mark>.id);</pre>
+<pre><i>3</i> </pre>
+</article>
+</section>
+<h3>Два индекса по строковому ключу</h3><section>
+<article>
+<pre><i>12</i>const <mark>cmsMap</mark> = new Map(<mark>cmsItems</mark>.map(item =&gt; [String(item.spareCode), item]));</pre>
+<pre><i>13</i>const <mark>dbMap</mark> = new Map(<mark>dbItems</mark>.map(item =&gt; [String(item.id), item]));</pre>
+<pre><i>14</i> </pre>
+</article>
+<article>
+<pre><i>4</i>const <mark>remoteLookup</mark> = new Map(<mark>remoteData</mark>.map(item =&gt; [String(item.spareCode), item]));</pre>
+<pre><i>5</i>const <mark>localLookup</mark> = new Map(<mark>localData</mark>.map(item =&gt; [String(item.id), item]));</pre>
+<pre><i>6</i> </pre>
+</article>
+</section>
+<h3>Сравнение семи полей</h3><section>
+<article>
+<pre><i>15</i>const <mark>str</mark> = <mark>value</mark> =&gt; (<mark>value</mark> === null || <mark>value</mark> === undefined ? &#x27;&#x27; : String(<mark>value</mark>));</pre>
+<pre><i>16</i> </pre>
+<pre><i>17</i>function <mark>hasChanges</mark>(<mark>cms</mark>, <mark>db</mark>) {</pre>
+<pre><i>18</i>  return (</pre>
+<pre><i>19</i>    <mark>str</mark>(<mark>cms</mark>.spareName) !== <mark>str</mark>(<mark>db</mark>.name) ||</pre>
+<pre><i>20</i>    <mark>str</mark>(<mark>cms</mark>.spareDescription) !== <mark>str</mark>(<mark>db</mark>.description) ||</pre>
+<pre><i>21</i>    <mark>str</mark>(<mark>cms</mark>.spareType) !== <mark>str</mark>(<mark>db</mark>.type) ||</pre>
+<pre><i>22</i>    <mark>str</mark>(<mark>cms</mark>.spareStatus) !== <mark>str</mark>(<mark>db</mark>.status) ||</pre>
+<pre><i>23</i>    Number(<mark>cms</mark>.price) !== Number(<mark>db</mark>.price) ||</pre>
+<pre><i>24</i>    Number(<mark>cms</mark>.quantity) !== Number(<mark>db</mark>.quantity) ||</pre>
+<pre><i>25</i>    <mark>str</mark>(<mark>cms</mark>.updatedAt) !== <mark>str</mark>(<mark>db</mark>.updated_at)</pre>
+<pre><i>26</i>  );</pre>
+<pre><i>27</i>}</pre>
+<pre><i>28</i> </pre>
+</article>
+<article>
+<pre><i>7</i>const <mark>normalize</mark> = <mark>val</mark> =&gt; (<mark>val</mark> === null || <mark>val</mark> === undefined ? &#x27;&#x27; : String(<mark>val</mark>));</pre>
+<pre><i>8</i> </pre>
+<pre><i>9</i>function <mark>isModified</mark>(<mark>remote</mark>, <mark>local</mark>) {</pre>
+<pre><i>10</i>  return (</pre>
+<pre><i>11</i>    <mark>normalize</mark>(<mark>remote</mark>.spareName) !== <mark>normalize</mark>(<mark>local</mark>.name) ||</pre>
+<pre><i>12</i>    <mark>normalize</mark>(<mark>remote</mark>.spareDescription) !== <mark>normalize</mark>(<mark>local</mark>.description) ||</pre>
+<pre><i>13</i>    <mark>normalize</mark>(<mark>remote</mark>.spareType) !== <mark>normalize</mark>(<mark>local</mark>.type) ||</pre>
+<pre><i>14</i>    <mark>normalize</mark>(<mark>remote</mark>.spareStatus) !== <mark>normalize</mark>(<mark>local</mark>.status) ||</pre>
+<pre><i>15</i>    Number(<mark>remote</mark>.price) !== Number(<mark>local</mark>.price) ||</pre>
+<pre><i>16</i>    Number(<mark>remote</mark>.quantity) !== Number(<mark>local</mark>.quantity) ||</pre>
+<pre><i>17</i>    <mark>normalize</mark>(<mark>remote</mark>.updatedAt) !== <mark>normalize</mark>(<mark>local</mark>.updated_at)</pre>
+<pre><i>18</i>  );</pre>
+<pre><i>19</i>}</pre>
+<pre><i>20</i> </pre>
+</article>
+</section>
+<h3>Три списка изменений</h3><section>
+<article>
+<pre><i>29</i><mark>const</mark> <mark>toInsert</mark> = [];</pre>
+<pre><i>30</i><mark>const</mark> <mark>toUpdate</mark> = [];</pre>
+<pre><i>31</i><mark>const</mark> <mark>toDelete</mark> = [];</pre>
+<pre><i>32</i> </pre>
+</article>
+<article>
+<pre><i>21</i><mark>let</mark> <mark>insert</mark> = [];</pre>
+<pre><i>22</i><mark>let</mark> <mark>update</mark> = [];</pre>
+<pre><i>23</i><mark>let</mark> <mark>deleteList</mark> = [];</pre>
+<pre><i>24</i> </pre>
+</article>
+</section>
+<h3>Новые, изменённые и вернувшиеся детали</h3><section>
+<article>
+<pre><i>33</i>for (<mark>const</mark> [<mark>spareCode</mark>, <mark>cmsItem</mark>] of <mark>cmsMap</mark>) {</pre>
+<pre><i>34</i>  <mark>const</mark> <mark>dbItem</mark> = <mark>dbMap</mark>.get(<mark>spareCode</mark>);</pre>
+<pre><i>35</i>  if (!<mark>dbItem</mark>) {</pre>
+<pre><i>36</i>    <mark>toInsert</mark>.push(<mark>cmsItem</mark>);</pre>
+<pre><i>37</i>  } else if (<mark>dbItem</mark>.is_deleted || <mark>hasChanges</mark>(<mark>cmsItem</mark>, <mark>dbItem</mark>)) {</pre>
+<pre><i>38</i>    <mark>/</mark><mark>/</mark> <mark>деталь</mark> <mark>изменилась</mark> <mark>или</mark> <mark>вернулась</mark> <mark>в</mark> <mark>CMS</mark> <mark>после</mark> <mark>удаления</mark></pre>
+<pre><i>39</i>    <mark>toUpdate</mark>.push(<mark>cmsItem</mark>);</pre>
+<pre><i>40</i>  }</pre>
+<pre><i>41</i>}</pre>
+<pre><i>42</i> </pre>
+</article>
+<article>
+<pre><i>25</i>for (<mark>let</mark> [<mark>code</mark>, <mark>remoteObj</mark>] of <mark>remoteLookup</mark>) {</pre>
+<pre><i>26</i>  <mark>let</mark> <mark>localObj</mark> = <mark>localLookup</mark>.get(<mark>code</mark>);</pre>
+<pre><i>27</i>  if (!<mark>localObj</mark>) {</pre>
+<pre><i>28</i>    <mark>insert</mark>.push(<mark>remoteObj</mark>);</pre>
+<pre><i>29</i>  } else if (<mark>localObj</mark>.is_deleted || <mark>isModified</mark>(<mark>remoteObj</mark>, <mark>localObj</mark>)) {</pre>
+<pre><i>30</i>    <mark>update</mark>.push(<mark>remoteObj</mark>);</pre>
+<pre><i>31</i>  }</pre>
+<pre><i>32</i>}</pre>
+<pre><i>33</i> </pre>
+</article>
+</section>
+<h3>Исчезнувшие детали</h3><section>
+<article>
+<pre><i>43</i>for (<mark>const</mark> [<mark>spareCode</mark>, <mark>dbItem</mark>] of <mark>dbMap</mark>) {</pre>
+<pre><i>44</i>  if (!<mark>cmsMap</mark>.has(<mark>spareCode</mark>) &amp;&amp; !<mark>dbItem</mark>.is_deleted) {</pre>
+<pre><i>45</i>    <mark>toDelete</mark>.push(<mark>spareCode</mark>);</pre>
+<pre><i>46</i>  }</pre>
+<pre><i>47</i>}</pre>
+<pre><i>48</i> </pre>
+</article>
+<article>
+<pre><i>34</i>for (<mark>let</mark> [<mark>code</mark>, <mark>localObj</mark>] of <mark>localLookup</mark>) {</pre>
+<pre><i>35</i>  if (!<mark>remoteLookup</mark>.has(<mark>code</mark>) &amp;&amp; !<mark>localObj</mark>.is_deleted) {</pre>
+<pre><i>36</i>    <mark>deleteList</mark>.push(<mark>code</mark>);</pre>
+<pre><i>37</i>  }</pre>
+<pre><i>38</i>}</pre>
+<pre><i>39</i> </pre>
+</article>
+</section>
+<h3>Счётчики и результат</h3><section>
+<article>
+<pre><i>49</i>return [{</pre>
+<pre><i>50</i>  json: {</pre>
+<pre><i>51</i>    <mark>cms_count</mark>: <mark>cmsMap</mark>.size,</pre>
+<pre><i>52</i>    <mark>db_count</mark>: <mark>dbMap</mark>.size,</pre>
+<pre><i>53</i>    <mark>to_insert</mark>: <mark>toInsert</mark>,</pre>
+<pre><i>54</i>    <mark>to_update</mark>: <mark>toUpdate</mark>,</pre>
+<pre><i>55</i>    <mark>to_delete</mark>: <mark>toDelete</mark><mark>,</mark></pre>
+<pre><i>56</i>  }<mark>,</mark></pre>
+<pre><i>57</i>}];</pre>
+</article>
+<article>
+<pre><i>40</i>return [{</pre>
+<pre><i>41</i>  json: {</pre>
+<pre><i>42</i>    <mark>remote_total</mark>: <mark>remoteLookup</mark>.size,</pre>
+<pre><i>43</i>    <mark>local_total</mark>: <mark>localLookup</mark>.size,</pre>
+<pre><i>44</i>    <mark>insert</mark>: <mark>insert</mark>,</pre>
+<pre><i>45</i>    <mark>update</mark>: <mark>update</mark>,</pre>
+<pre><i>46</i>    <mark>delete</mark>: <mark>deleteList</mark></pre>
+<pre><i>47</i>  }</pre>
+<pre><i>48</i>}];</pre>
+</article>
+</section>
+<h2>2. CSV · workflow.json L229 и Is_ar.json L167</h2>
+<h3>Порядок колонок</h3><section>
+<article>
+<pre><i>1</i><mark>/</mark><mark>/</mark> <mark>CSV</mark> <mark>для</mark> <mark>Report</mark> <mark>API</mark><mark>:</mark> <mark>без</mark> <mark>заголовка</mark><mark>,</mark> <mark>разделитель</mark> <mark>&quot;</mark><mark>;</mark><mark>&quot;</mark><mark>,</mark> <mark>перевод</mark> <mark>строки</mark> <mark>&quot;</mark><mark>\</mark><mark>n</mark><mark>&quot;</mark><mark>,</mark> <mark>UTF</mark> <mark>8</mark> <mark>без</mark> <mark>BOM</mark><mark>.</mark></pre>
+<pre><i>2</i><mark>/</mark><mark>/</mark> <mark>Стандартная</mark> <mark>операция</mark> <mark>Convert</mark> <mark>to</mark> <mark>File</mark> <mark>CSV</mark> <mark>всегда</mark> <mark>добавляет</mark> <mark>BOM</mark><mark>,</mark></pre>
+<pre><i>3</i><mark>/</mark><mark>/</mark> <mark>из</mark> <mark>за</mark> <mark>чего</mark> <mark>Report</mark> <mark>API</mark> <mark>не</mark> <mark>распознаёт</mark> <mark>код</mark> <mark>первой</mark> <mark>детали</mark><mark>.</mark></pre>
+<pre><i>4</i>const <mark>FIELDS</mark> = [&#x27;spareCode&#x27;, &#x27;spareName&#x27;, &#x27;spareDescription&#x27;, &#x27;spareType&#x27;,</pre>
+<pre><i>5</i>                &#x27;spareStatus&#x27;, &#x27;price&#x27;, &#x27;quantity&#x27;, &#x27;updatedAt&#x27;];</pre>
+<pre><i>6</i> </pre>
+</article>
+<article>
+<pre><i>1</i>const <mark>COLUMNS</mark> = [&#x27;spareCode&#x27;, &#x27;spareName&#x27;, &#x27;spareDescription&#x27;, &#x27;spareType&#x27;, &#x27;spareStatus&#x27;, &#x27;price&#x27;, &#x27;quantity&#x27;, &#x27;updatedAt&#x27;];</pre>
+<pre><i>2</i> </pre>
+</article>
+</section>
+<h3>Обработка пустых значений и кавычек</h3><section>
+<article>
+<pre><i>7</i>const <mark>escape</mark> = <mark>value</mark> =&gt; {</pre>
+<pre><i>8</i>  const <mark>s</mark> = <mark>value</mark> === null || <mark>value</mark> === undefined ? &#x27;&#x27; : String(<mark>value</mark>);</pre>
+<pre><i>9</i>  return /[;&quot;\r\n]/.test(<mark>s</mark>) ? &#x27;&quot;&#x27; + <mark>s</mark>.replace(/&quot;/g, &#x27;&quot;&quot;&#x27;) + &#x27;&quot;&#x27; : <mark>s</mark>;</pre>
+<pre><i>10</i>};</pre>
+<pre><i>11</i> </pre>
+</article>
+<article>
+<pre><i>3</i>const <mark>formatValue</mark> = <mark>val</mark> =&gt; {</pre>
+<pre><i>4</i>  const <mark>strVal</mark> = <mark>val</mark> === null || <mark>val</mark> === undefined ? &#x27;&#x27; : String(<mark>val</mark>);</pre>
+<pre><i>5</i>  return /[;&quot;\r\n]/.test(<mark>strVal</mark>) ? &#x27;&quot;&#x27; + <mark>strVal</mark>.replace(/&quot;/g, &#x27;&quot;&quot;&#x27;) + &#x27;&quot;&#x27; : <mark>strVal</mark>;</pre>
+<pre><i>6</i>};</pre>
+<pre><i>7</i> </pre>
+</article>
+</section>
+<h3>Фильтрация</h3><section>
+<article>
+<pre><i>12</i>const <mark>rows</mark> = $input.all()</pre>
+<pre><i>13</i>  .map(<mark>item</mark> =&gt; <mark>item</mark>.json)</pre>
+<pre><i>14</i>  .filter(row =&gt; row.spareCode);</pre>
+<pre><i>15</i> </pre>
+</article>
+<article>
+<pre><i>8</i>const <mark>dataset</mark> = $input.all().map(<mark>el</mark> =&gt; <mark>el</mark>.json).filter(row =&gt; row.spareCode);</pre>
+</article>
+</section>
+<h3>Сборка строк</h3><section>
+<article>
+<pre><i>16</i>const <mark>csv</mark> = <mark>rows</mark>.map(row =&gt; <mark>FIELDS</mark>.map(<mark>field</mark> =&gt; <mark>escape</mark>(row[<mark>field</mark>])).join(&#x27;;&#x27;)).join(&#x27;\n&#x27;);</pre>
+<pre><i>17</i> </pre>
+</article>
+<article>
+<pre><i>9</i>const <mark>csvOutput</mark> = <mark>dataset</mark>.map(row =&gt; <mark>COLUMNS</mark>.map(<mark>col</mark> =&gt; <mark>formatValue</mark>(row[<mark>col</mark>])).join(&#x27;;&#x27;)).join(&#x27;\n&#x27;);</pre>
+<pre><i>10</i> </pre>
+</article>
+</section>
+<h3>Возврат отчёта</h3><section>
+<article>
+<pre><i>18</i>return [{ json: { <mark>rows</mark>: <mark>rows</mark>.length, csv } }];</pre>
+</article>
+<article>
+<pre><i>11</i>return [{ json: { <mark>record_count</mark>: <mark>dataset</mark>.length, csv<mark>:</mark> <mark>csvOutput</mark> } }];</pre>
+</article>
+</section>
+<h2>Различия за пределами JavaScript</h2><p>У Бикбаевой отдельные SQL-узлы для вставки, обновления и отметки удалений. У Калугиной это три операции в одном узле. Идентификаторы узлов различаются. В Docker Compose различаются только адрес образа n8n в строке 19 и четыре строки комментариев. Общее происхождение шаблона остаётся возможным.</p></html>

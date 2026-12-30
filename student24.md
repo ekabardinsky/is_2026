@@ -1,0 +1,45 @@
+# Медведев Федор Евгеньевич · student24
+
+[Ведомость](students.md) · [Критерии](students.md#критерии)
+
+**Оценка за задание — 5 · Проверка кода — 5 · Итог — 2**
+
+[Версия на GitHub](https://github.com/frontmany/Integration/tree/e7a33000edd55e417f3f466daf179a9bad438646) · [Исходники](repos/student24/) · `e7a33000edd5`
+
+По решению преподавателя итоговая оценка за подтверждённый плагиат в случае C — 2. Оценки API и кода сохранены.
+
+## Как проходит синхронизация
+
+n8n проверяет завершённость выгрузки, наличие ключей и повторяющиеся коды до изменения БД. Отдельные параметризованные операции добавляют, обновляют и помечают выбывшие детали. CSV формируется из всей истории.
+
+## Обоснование оценки за код
+
+Проверки защищают от ложного массового удаления при неполной выдаче. Следующее улучшение — объединить изменения в транзакцию, чтобы ошибка между узлами не оставляла промежуточное состояние.
+
+## Где проверить в коде
+
+- `workflow.json` — [Get CMS Spares](repos/student24/workflow.json#L35), [Get DB Spares](repos/student24/workflow.json#L88), [Compare Spares](repos/student24/workflow.json#L111), [Insert New Spares](repos/student24/workflow.json#L124), [Update Changed Spares](repos/student24/workflow.json#L148), [Soft Delete Spares](repos/student24/workflow.json#L172), [Get Token](repos/student24/workflow.json#L196), [Select History For Report](repos/student24/workflow.json#L215), [Build CSV Lines](repos/student24/workflow.json#L237), [Convert to CSV](repos/student24/workflow.json#L250), [Send CSV Report](repos/student24/workflow.json#L269)
+
+## Сходство с другими работами
+
+[Методика и все случаи](plagiarism.md). Проценты отражают экспертную уверенность в заимствовании. Открытые случаи не меняют оценку.
+
+### Случай C
+
+**95% · Плагиат подтверждён преподавателем** · [5](student5.md), [24](student24.md)
+
+Один идентификатор workflow и одинаковые UUID всех 13 узлов n8n, 11 одинаковых названий. Совпадают настройки расписания и конвертации CSV. Это сильный признак общего экспорта. У 24 запрос токена перенесён, отличаются SQL и проверка неполной выгрузки.
+
+- student5 — [workflow.json, стр. 1](repos/student5/workflow.json#L1), [workflow.json, стр. 122](repos/student5/workflow.json#L122)
+- student24 — [workflow.json, стр. 1](repos/student24/workflow.json#L1), [workflow.json, стр. 113](repos/student24/workflow.json#L113)
+
+### Случай N
+
+**10% · На рассмотрении** · [25](student25.md), [5](student5.md), [15](student15.md), [24](student24.md)
+
+У 25 сходство Docker Compose с остальными составляет 91–93% по токенам. В основном совпадает инфраструктура n8n и PostgreSQL. У 25 иной механизм синхронизации через единый запрос WITH incoming. Связь 25 с остальными слаба.
+
+- student25 — [docker-compose.yml, стр. 1](repos/student25/docker-compose.yml#L1), [workflow.json, стр. 112](repos/student25/workflow.json#L112)
+- student5 — [docker-compose.yml, стр. 1](repos/student5/docker-compose.yml#L1)
+- student15 — [docker-compose.yml, стр. 1](repos/student15/docker-compose.yml#L1)
+- student24 — [docker-compose.yml, стр. 1](repos/student24/docker-compose.yml#L1)
