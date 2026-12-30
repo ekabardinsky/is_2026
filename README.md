@@ -15,7 +15,7 @@
 | 7 | Бушмакина Римма Михайловна | student7 | [Код](https://github.com/llisitss/integration) | 5 | 4 | 4 | [student7](students/student7.md) | Есть подозрения на списывание · [G](plagiarism.md#g), [J](plagiarism.md#j) |
 | 8 | Дудин Егор Васильевич | student8 | [Код](https://github.com/oozy666/system-integration-utmn) | 5 | 4 | 4 | [student8](students/student8.md) | Не выявлен |
 | 9 | Егоров Вадим Антонович | student9 | [Код](https://github.com/patrioooot/system-integration) | 5 | 4 | 2 | [student9](students/student9.md) | Плагиат · [B](plagiarism.md#b) |
-| 10 | Жуйкова Татьяна Ивановна | student10 | [Код](https://github.com/zhuikovatanya/integration-course) | 5 | 4 | 4 | [student10](students/student10.md) | Не выявлен |
+| 10 | Жуйкова Татьяна Ивановна | student10 | [Код](https://github.com/zhuikovatanya/integration-course) | 5 | 3 | 3 | [student10](students/student10.md) | Не выявлен |
 | 11 | Завьялов Артём Андреевич | student11 | [Код](https://github.com/artemka-Zavyalov/integration) | 5 | 4 | 4 | [student11](students/student11.md) | Есть подозрения на списывание · [J](plagiarism.md#j) |
 | 12 | Запоточный Дмитрий Игоревич | student12 | [Код](https://github.com/mudimka/integration) | 5 | 4 | 4 | [student12](students/student12.md) | Не выявлен |
 | 13 | Ильин Вячеслав Олегович | student13 | [Код](https://github.com/IlinSlavik/Integration-Ilin) | 5 |  |  | [student13](students/student13.md) | Не проверено |
@@ -47,7 +47,7 @@
 | 39 | Хамидов Солехджон Ахмадхонович | student39 | [Код](https://github.com/Solehjan/-integration-systems-project) | 5 | 5 | 5 | [student39](students/student39.md) | Есть подозрения на списывание · [K](plagiarism.md#k) |
 | 40 | Хамраев Махкамбек | student40 | [Код](https://github.com/maxbond3/CMS_to_Report_API_Integration) | 5 | 4 | 2 | [student40](students/student40.md) | Плагиат · [E](plagiarism.md#e) |
 | 41 | Хисамов Георгий Рамильевич | student41 | [Код](https://github.com/ggoqd/integration-n8n-2026) | 5 | 4 | 4 | [student41](students/student41.md) | Не выявлен |
-| 42 | Шкорупинский Александр Александрович | student42 | [Код](https://github.com/1DWASL0ST/integration) | 3 | 4 | 3 | [student42](students/student42.md) | Не выявлен |
+| 42 | Шкорупинский Александр Александрович | student42 | [Код](https://github.com/1DWASL0ST/integration) | 3 | 3 | 3 | [student42](students/student42.md) | Не выявлен |
 
 Ссылка «Код» ведёт в репозиторий студента. В индивидуальном разборе ссылка «Версия на GitHub» открывает именно тот коммит, который проверялся.
 

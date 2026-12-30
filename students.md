@@ -9,7 +9,7 @@
 | 7 | Бушмакина Римма Михайловна | student7 | <https://github.com/llisitss/integration> | 5 | 4 | 4 | [student7](students/student7.md) | Есть подозрения на списывание · [G](plagiarism.md#g), [J](plagiarism.md#j) |
 | 8 | Дудин Егор Васильевич | student8 | <https://github.com/oozy666/system-integration-utmn> | 5 | 4 | 4 | [student8](students/student8.md) | Не выявлен |
 | 9 | Егоров Вадим Антонович | student9 | <https://github.com/patrioooot/system-integration> | 5 | 4 | 2 | [student9](students/student9.md) | Плагиат · [B](plagiarism.md#b) |
-| 10 | Жуйкова Татьяна Ивановна | student10 | <https://github.com/zhuikovatanya/integration-course> | 5 | 4 | 4 | [student10](students/student10.md) | Не выявлен |
+| 10 | Жуйкова Татьяна Ивановна | student10 | <https://github.com/zhuikovatanya/integration-course> | 5 | 3 | 3 | [student10](students/student10.md) | Не выявлен |
 | 11 | Завьялов Артём Андреевич | student11 | <https://github.com/artemka-Zavyalov/integration> | 5 | 4 | 4 | [student11](students/student11.md) | Есть подозрения на списывание · [J](plagiarism.md#j) |
 | 12 | Запоточный Дмитрий Игоревич | student12 | <https://github.com/mudimka/integration> | 5 | 4 | 4 | [student12](students/student12.md) | Не выявлен |
 | 13 | Ильин Вячеслав Олегович | student13 | <https://github.com/IlinSlavik/Integration-Ilin> | 5 |  |  | [student13](students/student13.md) | Не проверено |
@@ -41,7 +41,7 @@
 | 39 | Хамидов Солехджон Ахмадхонович | student39 | <https://github.com/Solehjan/-integration-systems-project> | 5 | 5 | 5 | [student39](students/student39.md) | Есть подозрения на списывание · [K](plagiarism.md#k) |
 | 40 | Хамраев Махкамбек | student40 | <https://github.com/maxbond3/CMS_to_Report_API_Integration> | 5 | 4 | 2 | [student40](students/student40.md) | Плагиат · [E](plagiarism.md#e) |
 | 41 | Хисамов Георгий Рамильевич | student41 | <https://github.com/ggoqd/integration-n8n-2026> | 5 | 4 | 4 | [student41](students/student41.md) | Не выявлен |
-| 42 | Шкорупинский Александр Александрович | student42 | <https://github.com/1DWASL0ST/integration> | 3 | 4 | 3 | [student42](students/student42.md) | Не выявлен |
+| 42 | Шкорупинский Александр Александрович | student42 | <https://github.com/1DWASL0ST/integration> | 3 | 3 | 3 | [student42](students/student42.md) | Не выявлен |
 
 ## Критерии
 
@@ -49,7 +49,7 @@
 
 - **5** — есть оба потока, интеграционная платформа, пагинация, сохранение исчезнувших деталей и выгрузка истории из БД в CSV UTF-8 с разделителем `;`. Существенных дефектов при чтении кода не обнаружено.
 - **4** — снят балл за отсутствие платформы или обход её компонентов, в том числе прямые запросы из обработчиков. Также балл снижался за конкретные риски потери данных, нарушения CSV или невоспроизводимость полного цикла. Несколько замечаний к одному потоку не суммировались автоматически.
-- **3** — данные получаются динамически, но интеграции с БД нет.
+- **3** — данные получаются динамически, но интеграции с БД нет, либо оценка снизилась до 3 из-за двух отдельных замечаний. В работах 10 и 42 дополнительный балл снят за отсутствие получения токена Report API.
 - **2** — фиксированные данные подменяют рабочую интеграцию. Стартовый импорт прошлого периода, тестовые примеры и настройки сами по себе такой подменой не считаются.
 
 Проверены исходники 38 проектов из архивов HEAD GitHub. История коммитов не загружена. Проверка статическая, без запуска чужих приложений и повторной отправки CSV. Для трёх SQLite-проектов дополнительно проверено число строк в приложенной БД. В индивидуальных файлах приведены ссылки на изученную версию и строки исходного кода на GitHub.
