@@ -12,7 +12,7 @@
 | 10 | Жуйкова Татьяна Ивановна | student10 | <https://github.com/zhuikovatanya/integration-course> | 5 | 3 | 3 | [student10](students/student10.md) | Не выявлен |
 | 11 | Завьялов Артём Андреевич | student11 | <https://github.com/artemka-Zavyalov/integration> | 5 | 4 | 4 | [student11](students/student11.md) | Есть подозрения на списывание · [J](plagiarism.md#j) |
 | 12 | Запоточный Дмитрий Игоревич | student12 | <https://github.com/mudimka/integration> | 5 | 4 | 4 | [student12](students/student12.md) | Не выявлен |
-| 13 | Ильин Вячеслав Олегович | student13 | <https://github.com/IlinSlavik/Integration-Ilin> | 5 |  |  | [student13](students/student13.md) | Не проверено |
+| 13 | Ильин Вячеслав Олегович | student13 | <https://github.com/IlinSlavik/Integration-Ilin> | 5 | 4 | 4 | [student13](students/student13.md) | Есть подозрения на списывание · [O](plagiarism.md#o) |
 | 14 | Исобоев Умарджон Рустамджонович | student14 | <https://github.com/Multigeny/system-integration> | 5 | 4 | 4 | [student14](students/student14.md) | Не выявлен |
 | 15 | Калугина Арина Сергеевна | student15 | <https://github.com/Rinaze/IS> | 5 | 4 | 2 | [student15](students/student15.md) | Плагиат · [D](plagiarism.md#d) |
 | 16 | Кожевников Вадим Эдгарович | student16 |  |  |  |  | [student16](students/student16.md) | Не проверено |
@@ -31,7 +31,7 @@
 | 29 | Нурдинов Наби Махаматович | student29 | <https://github.com/yaanabi/integration-lab> | 5 | 5 | 5 | [student29](students/student29.md) | Есть подозрения на списывание · [I](plagiarism.md#i), [L](plagiarism.md#l) |
 | 30 | Обухова Алиса Алексеевна | student30 | <https://github.com/kklisssy/integration-obukhova> | 5 | 5 | 5 | [student30](students/student30.md) | Есть подозрения на списывание · [H](plagiarism.md#h), [L](plagiarism.md#l) |
 | 31 | Павленко Андрей Викторович | student31 | <https://github.com/AdminVDST/IntegraSystems> | 5 | 4 | 4 | [student31](students/student31.md) | Не выявлен |
-| 32 | Петин Роман Денисович | student32 | <https://github.com/Romaskaa/SystemIntegration_Petin> | 5 | 5 | 5 | [student32](students/student32.md) | Есть подозрения на списывание · [F](plagiarism.md#f) |
+| 32 | Петин Роман Денисович | student32 | <https://github.com/Romaskaa/SystemIntegration_Petin> | 5 | 5 | 5 | [student32](students/student32.md) | Есть подозрения на списывание · [F](plagiarism.md#f), [O](plagiarism.md#o) |
 | 33 | Пустовалова Юлия Владимировна | student33 | <https://github.com/yuppppppppp/Integr> | 5 | 5 | 5 | [student33](students/student33.md) | Есть подозрения на списывание · [F](plagiarism.md#f) |
 | 34 | Радионова Ангелина Витальевна | student34 | <https://github.com/rangelinaa/Integration_Lab_Radionova> | 5 | 4 | 4 | [student34](students/student34.md) | Не выявлен |
 | 35 | Репин Даниил Юрьевич | student35 | <https://github.com/great-yhwh/integration_system_23_01_redan> | 5 | 4 | 4 | [student35](students/student35.md) | Не выявлен |
@@ -52,6 +52,6 @@
 - **3** — данные получаются динамически, но интеграции с БД нет, либо оценка снизилась до 3 из-за двух отдельных замечаний. В работах 10 и 42 дополнительный балл снят за отсутствие получения токена Report API.
 - **2** — фиксированные данные подменяют рабочую интеграцию. Стартовый импорт прошлого периода, тестовые примеры и настройки сами по себе такой подменой не считаются.
 
-Проверены исходники 38 проектов из архивов HEAD GitHub. История коммитов не загружена. Проверка статическая, без запуска чужих приложений и повторной отправки CSV. Для трёх SQLite-проектов дополнительно проверено число строк в приложенной БД. В индивидуальных файлах приведены ссылки на изученную версию и строки исходного кода на GitHub.
+Проверены исходники 39 проектов из архивов HEAD GitHub. История коммитов не загружена. Проверка статическая, без запуска чужих приложений и повторной отправки CSV. Для трёх SQLite-проектов дополнительно проверено число строк в приложенной БД. В индивидуальных файлах приведены ссылки на изученную версию и строки исходного кода на GitHub.
 
-[Сравнение работ и обоснования по группам](plagiarism.md). Преподаватель подтвердил плагиат в A (23, 26, 27), B (9, 23, 26, 27), C (5, 24), D (5, 15) и E (1, 40). В случаях F–N отмечены подозрения на списывание без снижения оценки.
+[Сравнение работ и обоснования по группам](plagiarism.md). Преподаватель подтвердил плагиат в A (23, 26, 27), B (9, 23, 26, 27), C (5, 24), D (5, 15) и E (1, 40). В случаях F–O отмечены подозрения на списывание без снижения оценки.

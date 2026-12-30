@@ -18,7 +18,7 @@
 | 10 | Жуйкова Татьяна Ивановна | student10 | [Код](https://github.com/zhuikovatanya/integration-course) | 5 | 3 | 3 | [student10](students/student10.md) | Не выявлен |
 | 11 | Завьялов Артём Андреевич | student11 | [Код](https://github.com/artemka-Zavyalov/integration) | 5 | 4 | 4 | [student11](students/student11.md) | Есть подозрения на списывание · [J](plagiarism.md#j) |
 | 12 | Запоточный Дмитрий Игоревич | student12 | [Код](https://github.com/mudimka/integration) | 5 | 4 | 4 | [student12](students/student12.md) | Не выявлен |
-| 13 | Ильин Вячеслав Олегович | student13 | [Код](https://github.com/IlinSlavik/Integration-Ilin) | 5 |  |  | [student13](students/student13.md) | Не проверено |
+| 13 | Ильин Вячеслав Олегович | student13 | [Код](https://github.com/IlinSlavik/Integration-Ilin) | 5 | 4 | 4 | [student13](students/student13.md) | Есть подозрения на списывание · [O](plagiarism.md#o) |
 | 14 | Исобоев Умарджон Рустамджонович | student14 | [Код](https://github.com/Multigeny/system-integration) | 5 | 4 | 4 | [student14](students/student14.md) | Не выявлен |
 | 15 | Калугина Арина Сергеевна | student15 | [Код](https://github.com/Rinaze/IS) | 5 | 4 | 2 | [student15](students/student15.md) | Плагиат · [D](plagiarism.md#d) |
 | 16 | Кожевников Вадим Эдгарович | student16 |  |  |  |  | [student16](students/student16.md) | Не проверено |
@@ -37,7 +37,7 @@
 | 29 | Нурдинов Наби Махаматович | student29 | [Код](https://github.com/yaanabi/integration-lab) | 5 | 5 | 5 | [student29](students/student29.md) | Есть подозрения на списывание · [I](plagiarism.md#i), [L](plagiarism.md#l) |
 | 30 | Обухова Алиса Алексеевна | student30 | [Код](https://github.com/kklisssy/integration-obukhova) | 5 | 5 | 5 | [student30](students/student30.md) | Есть подозрения на списывание · [H](plagiarism.md#h), [L](plagiarism.md#l) |
 | 31 | Павленко Андрей Викторович | student31 | [Код](https://github.com/AdminVDST/IntegraSystems) | 5 | 4 | 4 | [student31](students/student31.md) | Не выявлен |
-| 32 | Петин Роман Денисович | student32 | [Код](https://github.com/Romaskaa/SystemIntegration_Petin) | 5 | 5 | 5 | [student32](students/student32.md) | Есть подозрения на списывание · [F](plagiarism.md#f) |
+| 32 | Петин Роман Денисович | student32 | [Код](https://github.com/Romaskaa/SystemIntegration_Petin) | 5 | 5 | 5 | [student32](students/student32.md) | Есть подозрения на списывание · [F](plagiarism.md#f), [O](plagiarism.md#o) |
 | 33 | Пустовалова Юлия Владимировна | student33 | [Код](https://github.com/yuppppppppp/Integr) | 5 | 5 | 5 | [student33](students/student33.md) | Есть подозрения на списывание · [F](plagiarism.md#f) |
 | 34 | Радионова Ангелина Витальевна | student34 | [Код](https://github.com/rangelinaa/Integration_Lab_Radionova) | 5 | 4 | 4 | [student34](students/student34.md) | Не выявлен |
 | 35 | Репин Даниил Юрьевич | student35 | [Код](https://github.com/great-yhwh/integration_system_23_01_redan) | 5 | 4 | 4 | [student35](students/student35.md) | Не выявлен |
@@ -70,7 +70,7 @@
 
 При проверке учитывалось, какие операции выполняет интеграционная платформа. Например, если маршрут Apache Camel обращается к БД через `JdbcTemplate` или Spring Data в обход компонентов Camel, оценка за код снижается на один балл. [Полная шкала оценок](students.md#критерии) описывает и другие основания для снижения.
 
-Проверка от 30 декабря 2026 года охватывает 38 доступных проектов из 42. Код анализировался без запуска приложений и повторной отправки отчётов. Для трёх проектов дополнительно проверено число записей в приложенной базе SQLite.
+Проверка от 30 декабря 2026 года охватывает 39 доступных проектов из 42. Код анализировался без запуска приложений и повторной отправки отчётов. Для трёх проектов дополнительно проверено число записей в приложенной базе SQLite.
 
 ## Как читать разбор совпадений
 
