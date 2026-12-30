@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/AdminVDST/IntegraSystems/tree/ad3e35e946013510dbc6955de75918ecdb13052e) · [Исходники](repos/student31/) · `ad3e35e94601`
+[Версия на GitHub](https://github.com/AdminVDST/IntegraSystems/tree/ad3e35e946013510dbc6955de75918ecdb13052e) · `ad3e35e94601`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@
 
 ## Где проверить в коде
 
-- `n8n/workflow.json` — [CMS: загрузить все детали](repos/student31/n8n/workflow.json#L18), [БД истории: сохранить детали](repos/student31/n8n/workflow.json#L66), [Report API: получить токен](repos/student31/n8n/workflow.json#L108), [БД истории: выбрать все детали](repos/student31/n8n/workflow.json#L135), [Сформировать CSV-отчёт](repos/student31/n8n/workflow.json#L154), [Report API: загрузить CSV](repos/student31/n8n/workflow.json#L171)
+- `n8n/workflow.json` — [CMS: загрузить все детали](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L18), [БД истории: сохранить детали](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L66), [Report API: получить токен](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L108), [БД истории: выбрать все детали](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L135), [Сформировать CSV-отчёт](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L154), [Report API: загрузить CSV](https://github.com/AdminVDST/IntegraSystems/blob/ad3e35e946013510dbc6955de75918ecdb13052e/n8n/workflow.json#L171)
 
 ## Сходство с другими работами
 

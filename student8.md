@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/oozy666/system-integration-utmn/tree/52087098743ef8a6829b7e78e1a3eb0b319559aa) · [Исходники](repos/student8/) · `52087098743e`
+[Версия на GitHub](https://github.com/oozy666/system-integration-utmn/tree/52087098743ef8a6829b7e78e1a3eb0b319559aa) · `52087098743e`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@ n8n получает страницы CMS, использует параметр
 
 ## Где проверить в коде
 
-- `workflows/sync_cms_to_report.json` — [Init Pagination](repos/student8/workflows/sync_cms_to_report.json#L29), [Fetch CMS Page](repos/student8/workflows/sync_cms_to_report.json#L39), [Upsert Spare to Postgres](repos/student8/workflows/sync_cms_to_report.json#L103), [Check Next Page](repos/student8/workflows/sync_cms_to_report.json#L123), [Select All Historical Spares](repos/student8/workflows/sync_cms_to_report.json#L163), [Build CSV](repos/student8/workflows/sync_cms_to_report.json#L181), [Get Auth Token](repos/student8/workflows/sync_cms_to_report.json#L191), [Upload CSV to Report API](repos/student8/workflows/sync_cms_to_report.json#L206)
+- `workflows/sync_cms_to_report.json` — [Init Pagination](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L29), [Fetch CMS Page](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L39), [Upsert Spare to Postgres](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L103), [Check Next Page](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L123), [Select All Historical Spares](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L163), [Build CSV](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L181), [Get Auth Token](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L191), [Upload CSV to Report API](https://github.com/oozy666/system-integration-utmn/blob/52087098743ef8a6829b7e78e1a3eb0b319559aa/workflows/sync_cms_to_report.json#L206)
 
 ## Сходство с другими работами
 

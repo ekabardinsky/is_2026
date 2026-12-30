@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/zazzzaz/integration/tree/d562751bdc66cb9dba5571bf6edd2ec1c77d603c) · [Исходники](repos/student21/) · `d562751bdc66`
+[Версия на GitHub](https://github.com/zazzzaz/integration/tree/d562751bdc66cb9dba5571bf6edd2ec1c77d603c) · `d562751bdc66`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@
 
 ## Где проверить в коде
 
-- `workflow.json` — [Get Token](repos/student21/workflow.json#L15), [Get CMS Spares](repos/student21/workflow.json#L33), [Upsert Postgres](repos/student21/workflow.json#L79), [Select All](repos/student21/workflow.json#L203), [Code in JavaScript](repos/student21/workflow.json#L225), [Send CSV](repos/student21/workflow.json#L238)
+- `workflow.json` — [Get Token](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L15), [Get CMS Spares](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L33), [Upsert Postgres](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L79), [Select All](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L203), [Code in JavaScript](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L225), [Send CSV](https://github.com/zazzzaz/integration/blob/d562751bdc66cb9dba5571bf6edd2ec1c77d603c/workflow.json#L238)
 
 ## Сходство с другими работами
 

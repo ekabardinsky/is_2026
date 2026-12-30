@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/elinakiztamum123-glitch/integration/tree/919786b37dabf92975d21da56a9dfbc60fff56d6) · [Исходники](repos/student2/) · `919786b37dab`
+[Версия на GitHub](https://github.com/elinakiztamum123-glitch/integration/tree/919786b37dabf92975d21da56a9dfbc60fff56d6) · `919786b37dab`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@
 
 ## Где проверить в коде
 
-- `period-2/workflow.json` — [Load CMS Spares](repos/student2/period-2/workflow.json#L15), [Upsert History DB](repos/student2/period-2/workflow.json#L56), [Read All History](repos/student2/period-2/workflow.json#L75), [Prepare CSV File](repos/student2/period-2/workflow.json#L91)
-- `workflow.json` — [Get Bearer Token](repos/student2/workflow.json#L16), [Fetch All CMS Pages](repos/student2/workflow.json#L31), [Upsert to PostgreSQL](repos/student2/workflow.json#L41), [Read All from DB](repos/student2/workflow.json#L59), [Build CSV](repos/student2/workflow.json#L77), [Upload CSV to Report API](repos/student2/workflow.json#L87)
+- `period-2/workflow.json` — [Load CMS Spares](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/period-2/workflow.json#L15), [Upsert History DB](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/period-2/workflow.json#L56), [Read All History](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/period-2/workflow.json#L75), [Prepare CSV File](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/period-2/workflow.json#L91)
+- `workflow.json` — [Get Bearer Token](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L16), [Fetch All CMS Pages](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L31), [Upsert to PostgreSQL](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L41), [Read All from DB](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L59), [Build CSV](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L77), [Upload CSV to Report API](https://github.com/elinakiztamum123-glitch/integration/blob/919786b37dabf92975d21da56a9dfbc60fff56d6/workflow.json#L87)
 
 ## Сходство с другими работами
 

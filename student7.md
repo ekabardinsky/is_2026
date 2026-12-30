@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/llisitss/integration/tree/603eb33db021c7a1508f79ed4e0db29df113bc9a) · [Исходники](repos/student7/) · `603eb33db021`
+[Версия на GitHub](https://github.com/llisitss/integration/tree/603eb33db021c7a1508f79ed4e0db29df113bc9a) · `603eb33db021`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@
 
 ## Где проверить в коде
 
-- `CmsSyncRoute.java` — [81](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L81) · [130](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L130) · [168](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L168)
-- `ReportRoute.java` — [61](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L61) · [73](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L73) · [94](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L94)
+- `CmsSyncRoute.java` — [81](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L81) · [130](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L130) · [168](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L168)
+- `ReportRoute.java` — [61](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L61) · [73](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L73) · [94](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L94)
 
 ## Сходство с другими работами
 
@@ -29,8 +29,8 @@
 
 В ReportRoute.java есть непрерывный совпадающий фрагмент из 158 токенов, включая сборку полей CSV. Похожи выборка истории и экранирование. Отличаются работа с датой, транспорт отправки и входящий маршрут. У 7 запись через Camel SQL, у 6 через JdbcTemplate. Порядок колонок задан API.
 
-- student6 — [ReportRoute.java, стр. 44](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L73)
-- student7 — [ReportRoute.java, стр. 44](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L73)
+- student6 — [ReportRoute.java, стр. 44](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L73)
+- student7 — [ReportRoute.java, стр. 44](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L73)
 
 ### Случай J
 
@@ -38,5 +38,5 @@
 
 В CmsSyncRoute совпадают выражение loopDoWhile с exchangeProperty.hasMore, параметр page в toD и способ увеличения страницы. Сам DSL целиком различается. У 7 есть split и Camel SQL, у 11 обновление через JdbcTemplate. Паттерн пагинации стандартный.
 
-- student7 — [CmsSyncRoute.java, стр. 70](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
-- student11 — [CmsSyncRoute.java, стр. 43](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)
+- student7 — [CmsSyncRoute.java, стр. 70](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
+- student11 — [CmsSyncRoute.java, стр. 43](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)

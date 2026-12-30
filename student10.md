@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/zhuikovatanya/integration-course/tree/24b6871e1867e2144e54bc1a1093a635b18597bb) · [Исходники](repos/student10/) · `24b6871e1867`
+[Версия на GitHub](https://github.com/zhuikovatanya/integration-course/tree/24b6871e1867e2144e54bc1a1093a635b18597bb) · `24b6871e1867`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@
 
 ## Где проверить в коде
 
-- `workflows/CMS Spares Sync.json` — [Convert to File](repos/student10/workflows/CMS%20Spares%20Sync.json#L4), [Upsert Current Spares](repos/student10/workflows/CMS%20Spares%20Sync.json#L22), [Get Spares for Export](repos/student10/workflows/CMS%20Spares%20Sync.json#L156), [Build CSV Content](repos/student10/workflows/CMS%20Spares%20Sync.json#L196), [Upload CSV Report](repos/student10/workflows/CMS%20Spares%20Sync.json#L209), [Fetch CMS Spares](repos/student10/workflows/CMS%20Spares%20Sync.json#L255)
-- `workflows/CMS TO Postgres History.json` — [Create History Index](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L4), [Prepare CMS Data](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L25), [Save Spare History](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L71), [Mark Deleted Spares](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L94), [Update Current Spares](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L117), [Fetch CMS Spares](repos/student10/workflows/CMS%20TO%20Postgres%20History.json#L151)
+- `workflows/CMS Spares Sync.json` — [Convert to File](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L4), [Upsert Current Spares](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L22), [Get Spares for Export](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L156), [Build CSV Content](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L196), [Upload CSV Report](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L209), [Fetch CMS Spares](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20Spares%20Sync.json#L255)
+- `workflows/CMS TO Postgres History.json` — [Create History Index](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L4), [Prepare CMS Data](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L25), [Save Spare History](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L71), [Mark Deleted Spares](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L94), [Update Current Spares](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L117), [Fetch CMS Spares](https://github.com/zhuikovatanya/integration-course/blob/24b6871e1867e2144e54bc1a1093a635b18597bb/workflows/CMS%20TO%20Postgres%20History.json#L151)
 
 ## Сходство с другими работами
 

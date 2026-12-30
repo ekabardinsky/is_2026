@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/FomkaST/cms-integration/tree/b5fec62aa1f80f79886442df32487c1eb8b00f92) · [Исходники](repos/student17/) · `b5fec62aa1f8`
+[Версия на GitHub](https://github.com/FomkaST/cms-integration/tree/b5fec62aa1f80f79886442df32487c1eb8b00f92) · `b5fec62aa1f8`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@
 
 ## Где проверить в коде
 
-- `workflow.json` — [Get Token](repos/student17/workflow.json#L4), [Upload CSV](repos/student17/workflow.json#L22), [Generate CSV](repos/student17/workflow.json#L93), [Fetch CMS Spare Parts](repos/student17/workflow.json#L117), [Upsert Spare Parts](repos/student17/workflow.json#L166), [Mark Inactive Spare Parts](repos/student17/workflow.json#L189), [Select All Spare Parts](repos/student17/workflow.json#L210)
+- `workflow.json` — [Get Token](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L4), [Upload CSV](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L22), [Generate CSV](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L93), [Fetch CMS Spare Parts](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L117), [Upsert Spare Parts](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L166), [Mark Inactive Spare Parts](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L189), [Select All Spare Parts](https://github.com/FomkaST/cms-integration/blob/b5fec62aa1f80f79886442df32487c1eb8b00f92/workflow.json#L210)
 
 ## Сходство с другими работами
 

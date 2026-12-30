@@ -4,7 +4,7 @@
 
 **Оценка за задание — 3 · Проверка кода — 5 · Итог — 3**
 
-[Версия на GitHub](https://github.com/nikitarepin1UTMN/integration-systems/tree/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1) · [Исходники](repos/student36/) · `b1d93ca12cb7`
+[Версия на GitHub](https://github.com/nikitarepin1UTMN/integration-systems/tree/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1) · `b1d93ca12cb7`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@ n8n собирает страницы, проверяет пустой набо�
 
 ## Где проверить в коде
 
-- `n8n/workflows/cms-sync.json` — [Шаг 1. Забрать детали из CMS](repos/student36/n8n/workflows/cms-sync.json#L38), [Шаг 2. Собрать и почистить](repos/student36/n8n/workflows/cms-sync.json#L92), [Шаг 3. Записать в историю (БД)](repos/student36/n8n/workflows/cms-sync.json#L105), [Шаг 4. Прочитать всю историю](repos/student36/n8n/workflows/cms-sync.json#L126), [Шаг 5. Собрать CSV](repos/student36/n8n/workflows/cms-sync.json#L147), [Шаг 6. Получить токен](repos/student36/n8n/workflows/cms-sync.json#L160), [Шаг 7. Отправить отчёт](repos/student36/n8n/workflows/cms-sync.json#L183), [Шаг 8. Записать лог прогона](repos/student36/n8n/workflows/cms-sync.json#L216)
+- `n8n/workflows/cms-sync.json` — [Шаг 1. Забрать детали из CMS](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L38), [Шаг 2. Собрать и почистить](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L92), [Шаг 3. Записать в историю (БД)](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L105), [Шаг 4. Прочитать всю историю](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L126), [Шаг 5. Собрать CSV](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L147), [Шаг 6. Получить токен](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L160), [Шаг 7. Отправить отчёт](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L183), [Шаг 8. Записать лог прогона](https://github.com/nikitarepin1UTMN/integration-systems/blob/b1d93ca12cb726a8acf1b6abb12b68bcd8e58eb1/n8n/workflows/cms-sync.json#L216)
 
 ## Сходство с другими работами
 

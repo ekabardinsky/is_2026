@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 5 · Итог — 5**
 
-[Версия на GitHub](https://github.com/extrickgirl/integration/tree/17d13e1720e1b012576de714894fdbcb52ab72bd) · [Исходники](repos/student19/) · `17d13e1720e1`
+[Версия на GitHub](https://github.com/extrickgirl/integration/tree/17d13e1720e1b012576de714894fdbcb52ab72bd) · `17d13e1720e1`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@
 
 ## Где проверить в коде
 
-- `workflows/send-report.json` — [Read Spares](repos/student19/workflows/send-report.json#L4), [Generate CSV](repos/student19/workflows/send-report.json#L25), [Get Auth Token](repos/student19/workflows/send-report.json#L38), [Send CSV Report](repos/student19/workflows/send-report.json#L66), [Check Result](repos/student19/workflows/send-report.json#L105)
-- `workflows/sync-spares.json.json` — [Получение деталей](repos/student19/workflows/sync-spares.json.json#L15), [Синхронизация БД](repos/student19/workflows/sync-spares.json.json#L60)
+- `workflows/send-report.json` — [Read Spares](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L4), [Generate CSV](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L25), [Get Auth Token](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L38), [Send CSV Report](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L66), [Check Result](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L105)
+- `workflows/sync-spares.json.json` — [Получение деталей](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L15), [Синхронизация БД](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L60)
 
 ## Сходство с другими работами
 
@@ -29,8 +29,8 @@
 
 В запросе upsert совпадают 99 последовательных токенов, сходство всего запроса 98,1%. Сходство JavaScript выгрузки около 80% до нормализации. У 19 два процесса и проверка результата, у 30 один процесс с проверкой подключения. Запрос типовой для данной схемы.
 
-- student19 — [sync-spares.json.json, стр. 63](repos/student19/workflows/sync-spares.json.json#L63), [send-report.json, стр. 27](repos/student19/workflows/send-report.json#L27)
-- student30 — [Obukhova integration n8n.json, стр. 86](repos/student30/Obukhova%20integration%20n8n.json#L86), [Obukhova integration n8n.json, стр. 186](repos/student30/Obukhova%20integration%20n8n.json#L186)
+- student19 — [sync-spares.json.json, стр. 63](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L63), [send-report.json, стр. 27](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L27)
+- student30 — [Obukhova integration n8n.json, стр. 86](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L86), [Obukhova integration n8n.json, стр. 186](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L186)
 
 ### Случай L
 
@@ -38,6 +38,6 @@
 
 Запрос upsert у 29 близок к 19 и 30 по токенам на 95–97%. Сходство сосредоточено в списке колонок, параметрах и ON CONFLICT. Это предсказуемая реализация одного контракта. Связь 19 с 30 разобрана отдельно в H.
 
-- student29 — [CMS TO Postgres.json, стр. 64](repos/student29/workflows/CMS%20TO%20Postgres.json#L64)
-- student19 — [sync-spares.json.json, стр. 63](repos/student19/workflows/sync-spares.json.json#L63)
-- student30 — [Obukhova integration n8n.json, стр. 86](repos/student30/Obukhova%20integration%20n8n.json#L86)
+- student29 — [CMS TO Postgres.json, стр. 64](https://github.com/yaanabi/integration-lab/blob/1cba442d6be899b64f31494649bae617471b4aeb/workflows/CMS%20TO%20Postgres.json#L64)
+- student19 — [sync-spares.json.json, стр. 63](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L63)
+- student30 — [Obukhova integration n8n.json, стр. 86](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L86)

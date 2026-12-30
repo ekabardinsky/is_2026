@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/artemka-Zavyalov/integration/tree/f17d408d0085858704820034c8abb7bdf1aa9100) · [Исходники](repos/student11/) · `f17d408d0085`
+[Версия на GitHub](https://github.com/artemka-Zavyalov/integration/tree/f17d408d0085858704820034c8abb7bdf1aa9100) · `f17d408d0085`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@ Camel выполняет запросы страниц CMS, получает т�
 
 ## Где проверить в коде
 
-- `CmsSyncRoute.java` — [59](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L59) · [87](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L87) · [101](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L101) · [142](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L142)
-- `ReportRoute.java` — [44](repos/student11/src/main/java/ru/artem/integration/ReportRoute.java#L44) · [63](repos/student11/src/main/java/ru/artem/integration/ReportRoute.java#L63) · [81](repos/student11/src/main/java/ru/artem/integration/ReportRoute.java#L81) · [118](repos/student11/src/main/java/ru/artem/integration/ReportRoute.java#L118)
+- `CmsSyncRoute.java` — [59](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L59) · [87](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L87) · [101](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L101) · [142](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L142)
+- `ReportRoute.java` — [44](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/ReportRoute.java#L44) · [63](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/ReportRoute.java#L63) · [81](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/ReportRoute.java#L81) · [118](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/ReportRoute.java#L118)
 
 ## Сходство с другими работами
 
@@ -29,5 +29,5 @@ Camel выполняет запросы страниц CMS, получает т�
 
 В CmsSyncRoute совпадают выражение loopDoWhile с exchangeProperty.hasMore, параметр page в toD и способ увеличения страницы. Сам DSL целиком различается. У 7 есть split и Camel SQL, у 11 обновление через JdbcTemplate. Паттерн пагинации стандартный.
 
-- student7 — [CmsSyncRoute.java, стр. 70](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
-- student11 — [CmsSyncRoute.java, стр. 43](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)
+- student7 — [CmsSyncRoute.java, стр. 70](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
+- student11 — [CmsSyncRoute.java, стр. 43](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)

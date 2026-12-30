@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/ggoqd/integration-n8n-2026/tree/5e96e331fd4e6efe9e0d16289f1f2766ed46a268) · [Исходники](repos/student41/) · `5e96e331fd4e`
+[Версия на GitHub](https://github.com/ggoqd/integration-n8n-2026/tree/5e96e331fd4e6efe9e0d16289f1f2766ed46a268) · `5e96e331fd4e`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@
 
 ## Где проверить в коде
 
-- `n8n/workflows/sync.json` — [CMS: получить детали](repos/student41/n8n/workflows/sync.json#L24), [БД: сохранить](repos/student41/n8n/workflows/sync.json#L92), [БД: пометить удалённые](repos/student41/n8n/workflows/sync.json#L245), [БД: все записи](repos/student41/n8n/workflows/sync.json#L267), [Собрать CSV](repos/student41/n8n/workflows/sync.json#L289), [Получить токен](repos/student41/n8n/workflows/sync.json#L302), [Отправить CSV](repos/student41/n8n/workflows/sync.json#L330)
+- `n8n/workflows/sync.json` — [CMS: получить детали](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L24), [БД: сохранить](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L92), [БД: пометить удалённые](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L245), [БД: все записи](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L267), [Собрать CSV](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L289), [Получить токен](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L302), [Отправить CSV](https://github.com/ggoqd/integration-n8n-2026/blob/5e96e331fd4e6efe9e0d16289f1f2766ed46a268/n8n/workflows/sync.json#L330)
 
 ## Сходство с другими работами
 

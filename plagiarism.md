@@ -33,9 +33,9 @@
 
 Все пять Java-файлов побайтно идентичны, включая оба маршрута Camel, клиент API, работу с БД и демонстрационный сервер. Совпадают также pom.xml, Dockerfile и compose.yaml. Отличия ограничены README, .env.example и у 27 ещё .gitignore.
 
-- student23 — [Main.java, стр. 43](repos/student23/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](repos/student23/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](repos/student23/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](repos/student23/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](repos/student23/src/main/java/course/stock/DemoServer.java#L49)
-- student26 — [Main.java, стр. 43](repos/student26/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](repos/student26/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](repos/student26/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](repos/student26/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](repos/student26/src/main/java/course/stock/DemoServer.java#L49)
-- student27 — [Main.java, стр. 43](repos/student27/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](repos/student27/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](repos/student27/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](repos/student27/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](repos/student27/src/main/java/course/stock/DemoServer.java#L49)
+- student23 — [Main.java, стр. 43](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/DemoServer.java#L49)
+- student26 — [Main.java, стр. 43](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/DemoServer.java#L49)
+- student27 — [Main.java, стр. 43](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Main.java#L43), [Inventory.java, стр. 51](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Inventory.java#L51), [CourseApi.java, стр. 49](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/CourseApi.java#L49), [Part.java, стр. 8](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Part.java#L8), [DemoServer.java, стр. 49](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/DemoServer.java#L49)
 
 ## B
 
@@ -43,10 +43,10 @@
 
 У 9 полностью совпадают CourseApi.java, Part.java и DemoServer.java с группой A. В Inventory.java сохранены все 135 строк исходного варианта и добавлено 70 строк. В Main.java совпадают 82 из 84 строк, включая маршруты collect и submit. У 9 добавлен restore. Итого совпадают 455 из 457 строк меньшей версии. Решение требуется только по 9.
 
-- student9 — [Main.java, стр. 43](repos/student9/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](repos/student9/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](repos/student9/src/main/java/course/stock/Inventory.java#L128)
-- student23 — [Main.java, стр. 43](repos/student23/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](repos/student23/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](repos/student23/src/main/java/course/stock/Inventory.java#L128)
-- student26 — [Main.java, стр. 43](repos/student26/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](repos/student26/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](repos/student26/src/main/java/course/stock/Inventory.java#L128)
-- student27 — [Main.java, стр. 43](repos/student27/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](repos/student27/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](repos/student27/src/main/java/course/stock/Inventory.java#L128)
+- student9 — [Main.java, стр. 43](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Inventory.java#L128)
+- student23 — [Main.java, стр. 43](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L128)
+- student26 — [Main.java, стр. 43](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Inventory.java#L128)
+- student27 — [Main.java, стр. 43](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Main.java#L43), [Main.java, стр. 52](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Main.java#L52), [Inventory.java, стр. 128](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Inventory.java#L128)
 
 ## C
 
@@ -54,8 +54,8 @@
 
 Один идентификатор workflow и одинаковые UUID всех 13 узлов n8n, 11 одинаковых названий. Совпадают настройки расписания и конвертации CSV. Это сильный признак общего экспорта. У 24 запрос токена перенесён, отличаются SQL и проверка неполной выгрузки.
 
-- student5 — [workflow.json, стр. 1](repos/student5/workflow.json#L1), [workflow.json, стр. 122](repos/student5/workflow.json#L122)
-- student24 — [workflow.json, стр. 1](repos/student24/workflow.json#L1), [workflow.json, стр. 113](repos/student24/workflow.json#L113)
+- student5 — [workflow.json, стр. 1](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L1), [workflow.json, стр. 122](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L122)
+- student24 — [workflow.json, стр. 1](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/workflow.json#L1), [workflow.json, стр. 113](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/workflow.json#L113)
 
 ## D
 
@@ -65,8 +65,8 @@
 
 Два блока JavaScript сохраняют почти одну структуру при переименовании переменных. Сходство сравнения CMS с БД после нормализации составляет 95%, сборки CSV — 99,5%. Без замены слов, но после удаления комментариев и пробелов, сходство по токенам составляет 78,6% и 89,1%. В обоих решениях сравниваются семь полей в одном порядке, цена и количество приводятся к Number. Два цикла одинаково обрабатывают возврат и исчезновение позиции. В обоих нет проверки полноты набора перед расчётом удалений. Совпадает порядок построения двух Map, обработки вернувшихся деталей и вычисления удалений. В Docker Compose различаются только запись имени образа n8n и четыре строки комментариев. У 15 изменения БД объединены в один узел, UUID различаются.
 
-- student5 — [workflow.json, стр. 122](repos/student5/workflow.json#L122), [workflow.json, стр. 229](repos/student5/workflow.json#L229), [docker-compose.yml, стр. 1](repos/student5/docker-compose.yml#L1)
-- student15 — [Is_ar.json, стр. 132](repos/student15/Is_ar.json#L132), [Is_ar.json, стр. 167](repos/student15/Is_ar.json#L167), [docker-compose.yml, стр. 1](repos/student15/docker-compose.yml#L1)
+- student5 — [workflow.json, стр. 122](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L122), [workflow.json, стр. 229](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L229), [docker-compose.yml, стр. 1](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L1)
+- student15 — [Is_ar.json, стр. 132](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L132), [Is_ar.json, стр. 167](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L167), [docker-compose.yml, стр. 1](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L1)
 
 ## E
 
@@ -74,8 +74,8 @@
 
 Совпадает последовательность семи узлов n8n. Полностью одинаковы параметры запроса CMS, получения токена и чтения PostgreSQL. Обе реализации формируют csvData через вложенный map и join без экранирования. У 1 отдельно преобразуется цена, различаются импорт начального снимка и идентификаторы узлов.
 
-- student1 — [Sync CMS and Send Report.json, стр. 50](repos/student1/n8n/Sync%20CMS%20and%20Send%20Report.json#L50)
-- student40 — [workflow.json, стр. 212](repos/student40/n8n/workflow.json#L212)
+- student1 — [Sync CMS and Send Report.json, стр. 50](https://github.com/dovletmyratagayev002/integration-lab/blob/fef10660af3a4b6783697aff71cebb61ba98f01b/n8n/Sync%20CMS%20and%20Send%20Report.json#L50)
+- student40 — [workflow.json, стр. 212](https://github.com/maxbond3/CMS_to_Report_API_Integration/blob/470a5c5bc0543c5c93d70c002f1b76b4debadc2b/n8n/workflow.json#L212)
 
 ## F
 
@@ -83,8 +83,8 @@
 
 После удаления пробелов полностью совпадает тело escapeCsv длиной 127 символов. Совпадают параметры запроса CMS, оба проекта используют один тип узла SQLite. У 33 есть нормализация полей, другая таблица и проверка результата. Функция короткая и допускает типовое решение.
 
-- student32 — [Синхронизация CMS с SQLite (Петин).json, стр. 139](repos/student32/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%D1%81%20SQLite%20%28%D0%9F%D0%B5%D1%82%D0%B8%D0%BD%29.json#L139)
-- student33 — [Итоговый архив деталей CMS в SQLite - Пустовалова.json, стр. 148](repos/student33/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B9%20CMS%20%D0%B2%20SQLite%20-%20%D0%9F%D1%83%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0.json#L148)
+- student32 — [Синхронизация CMS с SQLite (Петин).json, стр. 139](https://github.com/Romaskaa/SystemIntegration_Petin/blob/d92bd98e3917ebab941ae6b579ee55353ae9b23d/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%D1%81%20SQLite%20%28%D0%9F%D0%B5%D1%82%D0%B8%D0%BD%29.json#L139)
+- student33 — [Итоговый архив деталей CMS в SQLite - Пустовалова.json, стр. 148](https://github.com/yuppppppppp/Integr/blob/66d293b4b0148bacfcde5c831f95ffa9031f6dc4/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B9%20CMS%20%D0%B2%20SQLite%20-%20%D0%9F%D1%83%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0.json#L148)
 
 ## G
 
@@ -92,8 +92,8 @@
 
 В ReportRoute.java есть непрерывный совпадающий фрагмент из 158 токенов, включая сборку полей CSV. Похожи выборка истории и экранирование. Отличаются работа с датой, транспорт отправки и входящий маршрут. У 7 запись через Camel SQL, у 6 через JdbcTemplate. Порядок колонок задан API.
 
-- student6 — [ReportRoute.java, стр. 44](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L73)
-- student7 — [ReportRoute.java, стр. 44](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L73)
+- student6 — [ReportRoute.java, стр. 44](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L73)
+- student7 — [ReportRoute.java, стр. 44](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L73)
 
 ## H
 
@@ -101,8 +101,8 @@
 
 В запросе upsert совпадают 99 последовательных токенов, сходство всего запроса 98,1%. Сходство JavaScript выгрузки около 80% до нормализации. У 19 два процесса и проверка результата, у 30 один процесс с проверкой подключения. Запрос типовой для данной схемы.
 
-- student19 — [sync-spares.json.json, стр. 63](repos/student19/workflows/sync-spares.json.json#L63), [send-report.json, стр. 27](repos/student19/workflows/send-report.json#L27)
-- student30 — [Obukhova integration n8n.json, стр. 86](repos/student30/Obukhova%20integration%20n8n.json#L86), [Obukhova integration n8n.json, стр. 186](repos/student30/Obukhova%20integration%20n8n.json#L186)
+- student19 — [sync-spares.json.json, стр. 63](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L63), [send-report.json, стр. 27](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/send-report.json#L27)
+- student30 — [Obukhova integration n8n.json, стр. 86](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L86), [Obukhova integration n8n.json, стр. 186](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L186)
 
 ## I
 
@@ -110,8 +110,8 @@
 
 Тела escapeCsv и escapeCsvValue идентичны без пробелов, 145 символов. Оба решения обходят список полей при формировании строк. У 18 SQLite и единый процесс, у 29 PostgreSQL и два процесса. Короткий типовой алгоритм слабо указывает на заимствование.
 
-- student18 — [Синхронизация CMS (Корниенко).json, стр. 115](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L115)
-- student29 — [Historical Spare Parts Export.json, стр. 38](repos/student29/workflows/Historical%20Spare%20Parts%20Export.json#L38)
+- student18 — [Синхронизация CMS (Корниенко).json, стр. 115](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L115)
+- student29 — [Historical Spare Parts Export.json, стр. 38](https://github.com/yaanabi/integration-lab/blob/1cba442d6be899b64f31494649bae617471b4aeb/workflows/Historical%20Spare%20Parts%20Export.json#L38)
 
 ## J
 
@@ -119,8 +119,8 @@
 
 В CmsSyncRoute совпадают выражение loopDoWhile с exchangeProperty.hasMore, параметр page в toD и способ увеличения страницы. Сам DSL целиком различается. У 7 есть split и Camel SQL, у 11 обновление через JdbcTemplate. Паттерн пагинации стандартный.
 
-- student7 — [CmsSyncRoute.java, стр. 70](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](repos/student7/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
-- student11 — [CmsSyncRoute.java, стр. 43](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](repos/student11/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)
+- student7 — [CmsSyncRoute.java, стр. 70](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L70), [CmsSyncRoute.java, стр. 154](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/CmsSyncRoute.java#L154)
+- student11 — [CmsSyncRoute.java, стр. 43](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L43), [CmsSyncRoute.java, стр. 134](https://github.com/artemka-Zavyalov/integration/blob/f17d408d0085858704820034c8abb7bdf1aa9100/src/main/java/ru/artem/integration/CmsSyncRoute.java#L134)
 
 ## K
 
@@ -128,9 +128,9 @@
 
 У 39 та же последовательность семи типов узлов, что у 1 и 40, близко настроены поля upsert. Однако CSV формируется на Python вместо JavaScript, общих UUID нет. Оценка относится только к связи 39 с парой E.
 
-- student39 — [integration_workflow_period2_public.json, стр. 217](repos/student39/integration_workflow_period2_public.json#L217)
-- student1 — [Sync CMS and Send Report.json, стр. 50](repos/student1/n8n/Sync%20CMS%20and%20Send%20Report.json#L50)
-- student40 — [workflow.json, стр. 212](repos/student40/n8n/workflow.json#L212)
+- student39 — [integration_workflow_period2_public.json, стр. 217](https://github.com/Solehjan/-integration-systems-project/blob/1a4e17b906ed151535264c0d8b5fad944d3baece/integration_workflow_period2_public.json#L217)
+- student1 — [Sync CMS and Send Report.json, стр. 50](https://github.com/dovletmyratagayev002/integration-lab/blob/fef10660af3a4b6783697aff71cebb61ba98f01b/n8n/Sync%20CMS%20and%20Send%20Report.json#L50)
+- student40 — [workflow.json, стр. 212](https://github.com/maxbond3/CMS_to_Report_API_Integration/blob/470a5c5bc0543c5c93d70c002f1b76b4debadc2b/n8n/workflow.json#L212)
 
 ## L
 
@@ -138,9 +138,9 @@
 
 Запрос upsert у 29 близок к 19 и 30 по токенам на 95–97%. Сходство сосредоточено в списке колонок, параметрах и ON CONFLICT. Это предсказуемая реализация одного контракта. Связь 19 с 30 разобрана отдельно в H.
 
-- student29 — [CMS TO Postgres.json, стр. 64](repos/student29/workflows/CMS%20TO%20Postgres.json#L64)
-- student19 — [sync-spares.json.json, стр. 63](repos/student19/workflows/sync-spares.json.json#L63)
-- student30 — [Obukhova integration n8n.json, стр. 86](repos/student30/Obukhova%20integration%20n8n.json#L86)
+- student29 — [CMS TO Postgres.json, стр. 64](https://github.com/yaanabi/integration-lab/blob/1cba442d6be899b64f31494649bae617471b4aeb/workflows/CMS%20TO%20Postgres.json#L64)
+- student19 — [sync-spares.json.json, стр. 63](https://github.com/extrickgirl/integration/blob/17d13e1720e1b012576de714894fdbcb52ab72bd/workflows/sync-spares.json.json#L63)
+- student30 — [Obukhova integration n8n.json, стр. 86](https://github.com/kklisssy/integration-obukhova/blob/41289719ac214b1de21f1315f87c67ae35ff54bf/Obukhova%20integration%20n8n.json#L86)
 
 ## M
 
@@ -148,11 +148,11 @@
 
 В Spare.parse и Part.from совпадает порядок проверок quantity, вызовы text и порядок полей. У 28 дополнительно проверяются тип, статус, цена и дата, иначе устроены маршруты, хранилище и тесты. Совпадение с группой A и 9 ограничено типовым разбором данных.
 
-- student28 — [Spare.java, стр. 14](repos/student28/src/main/java/ru/myasnikov/integration/Spare.java#L14)
-- student9 — [Part.java, стр. 8](repos/student9/src/main/java/course/stock/Part.java#L8)
-- student23 — [Part.java, стр. 8](repos/student23/src/main/java/course/stock/Part.java#L8)
-- student26 — [Part.java, стр. 8](repos/student26/src/main/java/course/stock/Part.java#L8)
-- student27 — [Part.java, стр. 8](repos/student27/src/main/java/course/stock/Part.java#L8)
+- student28 — [Spare.java, стр. 14](https://github.com/dydyvany11-max/warehouse-integration-student28/blob/d63d22a976a9e0896708ec268f2ef154e6ac2a52/src/main/java/ru/myasnikov/integration/Spare.java#L14)
+- student9 — [Part.java, стр. 8](https://github.com/patrioooot/system-integration/blob/90e05294a7ba4443a4a6d637d01adec48b152439/src/main/java/course/stock/Part.java#L8)
+- student23 — [Part.java, стр. 8](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Part.java#L8)
+- student26 — [Part.java, стр. 8](https://github.com/johncaston1k/IntegrationStudent26/blob/51fd228b521e5eedd8cb08c0e05504727cf9e75d/src/main/java/course/stock/Part.java#L8)
+- student27 — [Part.java, стр. 8](https://github.com/sshvch/stock-bridge-camel-student27/blob/c6a0da4d9a0a8e2c6e5eec56d2dd8dfdbc22e3a6/src/main/java/course/stock/Part.java#L8)
 
 ## N
 
@@ -160,7 +160,7 @@
 
 У 25 сходство Docker Compose с остальными составляет 91–93% по токенам. В основном совпадает инфраструктура n8n и PostgreSQL. У 25 иной механизм синхронизации через единый запрос WITH incoming. Связь 25 с остальными слаба.
 
-- student25 — [docker-compose.yml, стр. 1](repos/student25/docker-compose.yml#L1), [workflow.json, стр. 112](repos/student25/workflow.json#L112)
-- student5 — [docker-compose.yml, стр. 1](repos/student5/docker-compose.yml#L1)
-- student15 — [docker-compose.yml, стр. 1](repos/student15/docker-compose.yml#L1)
-- student24 — [docker-compose.yml, стр. 1](repos/student24/docker-compose.yml#L1)
+- student25 — [docker-compose.yml, стр. 1](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/docker-compose.yml#L1), [workflow.json, стр. 112](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/workflow.json#L112)
+- student5 — [docker-compose.yml, стр. 1](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L1)
+- student15 — [docker-compose.yml, стр. 1](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L1)
+- student24 — [docker-compose.yml, стр. 1](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/docker-compose.yml#L1)

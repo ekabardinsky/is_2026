@@ -4,7 +4,7 @@
 
 **Оценка за задание — 3 · Проверка кода — 4 · Итог — 3**
 
-[Версия на GitHub](https://github.com/1DWASL0ST/integration/tree/7e25a972c10bad9d22e4475b3685e4a0f4f76644) · [Исходники](repos/student42/) · `7e25a972c10b`
+[Версия на GitHub](https://github.com/1DWASL0ST/integration/tree/7e25a972c10bad9d22e4475b3685e4a0f4f76644) · `7e25a972c10b`
 
 ## Как проходит синхронизация
 
@@ -16,9 +16,9 @@
 
 ## Где проверить в коде
 
-- `cms-sync.camel.yaml` — [12](repos/student42/cms-sync.camel.yaml#L12) · [47](repos/student42/cms-sync.camel.yaml#L47) · [86](repos/student42/cms-sync.camel.yaml#L86) · [219](repos/student42/cms-sync.camel.yaml#L219) · [261](repos/student42/cms-sync.camel.yaml#L261) · [290](repos/student42/cms-sync.camel.yaml#L290) · [339](repos/student42/cms-sync.camel.yaml#L339) · [342](repos/student42/cms-sync.camel.yaml#L342)
-- `CsvBuilder.java` — [11](repos/student42/CsvBuilder.java#L11)
-- `README.md` — [1](repos/student42/README.md#L1)
+- `cms-sync.camel.yaml` — [12](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L12) · [47](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L47) · [86](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L86) · [219](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L219) · [261](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L261) · [290](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L290) · [339](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L339) · [342](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/cms-sync.camel.yaml#L342)
+- `CsvBuilder.java` — [11](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/CsvBuilder.java#L11)
+- `README.md` — [1](https://github.com/1DWASL0ST/integration/blob/7e25a972c10bad9d22e4475b3685e4a0f4f76644/README.md#L1)
 
 ## Сходство с другими работами
 

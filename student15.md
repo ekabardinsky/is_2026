@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 2**
 
-[Версия на GitHub](https://github.com/Rinaze/IS/tree/2c7358361419bb50086555defb095bd679420266) · [Исходники](repos/student15/) · `2c7358361419`
+[Версия на GitHub](https://github.com/Rinaze/IS/tree/2c7358361419bb50086555defb095bd679420266) · `2c7358361419`
 
 По решению преподавателя итоговая оценка за подтверждённый плагиат в случае D — 2. Оценки API и кода сохранены.
 
@@ -18,7 +18,7 @@ n8n сравнивает CMS с локальной таблицей, обраб�
 
 ## Где проверить в коде
 
-- `Is_ar.json` — [Отправка в Report API](repos/student15/Is_ar.json#L4), [Авторизация](repos/student15/Is_ar.json#L46), [CMS](repos/student15/Is_ar.json#L64), [Чтение БД](repos/student15/Is_ar.json#L107), [Синхронизация CMS и БД](repos/student15/Is_ar.json#L130), [Выборка активных записей](repos/student15/Is_ar.json#L143), [Форматирование в CSV](repos/student15/Is_ar.json#L165), [Конвертация в файл CSV](repos/student15/Is_ar.json#L178), [Актуализация БД](repos/student15/Is_ar.json#L197)
+- `Is_ar.json` — [Отправка в Report API](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L4), [Авторизация](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L46), [CMS](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L64), [Чтение БД](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L107), [Синхронизация CMS и БД](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L130), [Выборка активных записей](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L143), [Форматирование в CSV](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L165), [Конвертация в файл CSV](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L178), [Актуализация БД](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L197)
 
 ## Сходство с другими работами
 
@@ -113,8 +113,8 @@ const formatValue = val => {
 
 У Бикбаевой три отдельных SQL-узла для вставки, обновления и пометки удалений. У Калугиной эти операции собраны в одном узле. Идентификаторы узлов различаются. Решение преподавателя относится к обеим работам и не устанавливает направление заимствования.
 
-- student5 — [workflow.json, стр. 122](repos/student5/workflow.json#L122), [workflow.json, стр. 229](repos/student5/workflow.json#L229), [docker-compose.yml, стр. 19](repos/student5/docker-compose.yml#L19)
-- student15 — [Is_ar.json, стр. 132](repos/student15/Is_ar.json#L132), [Is_ar.json, стр. 167](repos/student15/Is_ar.json#L167), [docker-compose.yml, стр. 19](repos/student15/docker-compose.yml#L19)
+- student5 — [workflow.json, стр. 122](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L122), [workflow.json, стр. 229](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L229), [docker-compose.yml, стр. 19](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L19)
+- student15 — [Is_ar.json, стр. 132](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L132), [Is_ar.json, стр. 167](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L167), [docker-compose.yml, стр. 19](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L19)
 
 ### Случай N
 
@@ -122,7 +122,7 @@ const formatValue = val => {
 
 У 25 сходство Docker Compose с остальными составляет 91–93% по токенам. В основном совпадает инфраструктура n8n и PostgreSQL. У 25 иной механизм синхронизации через единый запрос WITH incoming. Связь 25 с остальными слаба.
 
-- student25 — [docker-compose.yml, стр. 19](repos/student25/docker-compose.yml#L19), [workflow.json, стр. 112](repos/student25/workflow.json#L112)
-- student5 — [docker-compose.yml, стр. 19](repos/student5/docker-compose.yml#L19)
-- student15 — [docker-compose.yml, стр. 19](repos/student15/docker-compose.yml#L19)
-- student24 — [docker-compose.yml, стр. 19](repos/student24/docker-compose.yml#L19)
+- student25 — [docker-compose.yml, стр. 19](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/docker-compose.yml#L19), [workflow.json, стр. 112](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/workflow.json#L112)
+- student5 — [docker-compose.yml, стр. 19](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L19)
+- student15 — [docker-compose.yml, стр. 19](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L19)
+- student24 — [docker-compose.yml, стр. 19](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/docker-compose.yml#L19)

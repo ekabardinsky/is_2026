@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/Frozaxxx/integration-lab/tree/a6463bd48005dc657d78edef936ec5a38e20499c) · [Исходники](repos/student20/) · `a6463bd48005`
+[Версия на GitHub](https://github.com/Frozaxxx/integration-lab/tree/a6463bd48005dc657d78edef936ec5a38e20499c) · `a6463bd48005`
 
 ## Как проходит синхронизация
 
@@ -16,10 +16,10 @@ Python загружает страницы CMS и применяет измен�
 
 ## Где проверить в коде
 
-- `application.py` — [37](repos/student20/parts_sync/application.py#L37) · [45](repos/student20/parts_sync/application.py#L45)
-- `sqlite_inventory.py` — [28](repos/student20/parts_sync/infrastructure/sqlite_inventory.py#L28) · [65](repos/student20/parts_sync/infrastructure/sqlite_inventory.py#L65) · [74](repos/student20/parts_sync/infrastructure/sqlite_inventory.py#L74)
-- `course_api.py` — [68](repos/student20/parts_sync/infrastructure/course_api.py#L68) · [105](repos/student20/parts_sync/infrastructure/course_api.py#L105)
-- `test_sync.py` — [68](repos/student20/test_sync.py#L68)
+- `application.py` — [37](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/application.py#L37) · [45](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/application.py#L45)
+- `sqlite_inventory.py` — [28](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/infrastructure/sqlite_inventory.py#L28) · [65](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/infrastructure/sqlite_inventory.py#L65) · [74](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/infrastructure/sqlite_inventory.py#L74)
+- `course_api.py` — [68](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/infrastructure/course_api.py#L68) · [105](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/parts_sync/infrastructure/course_api.py#L105)
+- `test_sync.py` — [68](https://github.com/Frozaxxx/integration-lab/blob/a6463bd48005dc657d78edef936ec5a38e20499c/test_sync.py#L68)
 
 ## Сходство с другими работами
 

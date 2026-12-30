@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 2**
 
-[Версия на GitHub](https://github.com/nadia-bikbaeva/integration-n/tree/f702dc11eaf62860a69294d251ed1ccb4925e6d3) · [Исходники](repos/student5/) · `f702dc11eaf6`
+[Версия на GitHub](https://github.com/nadia-bikbaeva/integration-n/tree/f702dc11eaf62860a69294d251ed1ccb4925e6d3) · `f702dc11eaf6`
 
 По решению преподавателя итоговая оценка за подтверждённый плагиат в случаях C и D — 2. Оценки API и кода сохранены.
 
@@ -18,7 +18,7 @@
 
 ## Где проверить в коде
 
-- `workflow.json` — [Get Token](repos/student5/workflow.json#L35), [Get CMS Spares](repos/student5/workflow.json#L53), [Get DB Spares](repos/student5/workflow.json#L97), [Sync CMS and DB Spares](repos/student5/workflow.json#L120), [Insert New Spares](repos/student5/workflow.json#L133), [Update Changed Spares](repos/student5/workflow.json#L157), [Soft Delete Spares](repos/student5/workflow.json#L181), [Select All For Report](repos/student5/workflow.json#L205), [Build CSV Lines](repos/student5/workflow.json#L227), [Convert to CSV](repos/student5/workflow.json#L240), [Send CSV Report](repos/student5/workflow.json#L259)
+- `workflow.json` — [Get Token](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L35), [Get CMS Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L53), [Get DB Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L97), [Sync CMS and DB Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L120), [Insert New Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L133), [Update Changed Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L157), [Soft Delete Spares](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L181), [Select All For Report](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L205), [Build CSV Lines](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L227), [Convert to CSV](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L240), [Send CSV Report](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L259)
 
 ## Сходство с другими работами
 
@@ -30,8 +30,8 @@
 
 Один идентификатор workflow и одинаковые UUID всех 13 узлов n8n, 11 одинаковых названий. Совпадают настройки расписания и конвертации CSV. Это сильный признак общего экспорта. У 24 запрос токена перенесён, отличаются SQL и проверка неполной выгрузки.
 
-- student5 — [workflow.json, стр. 1](repos/student5/workflow.json#L1), [workflow.json, стр. 122](repos/student5/workflow.json#L122)
-- student24 — [workflow.json, стр. 1](repos/student24/workflow.json#L1), [workflow.json, стр. 113](repos/student24/workflow.json#L113)
+- student5 — [workflow.json, стр. 1](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L1), [workflow.json, стр. 122](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L122)
+- student24 — [workflow.json, стр. 1](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/workflow.json#L1), [workflow.json, стр. 113](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/workflow.json#L113)
 
 ### Случай D
 
@@ -122,8 +122,8 @@ const formatValue = val => {
 
 У Бикбаевой три отдельных SQL-узла для вставки, обновления и пометки удалений. У Калугиной эти операции собраны в одном узле. Идентификаторы узлов различаются. Решение преподавателя относится к обеим работам и не устанавливает направление заимствования.
 
-- student5 — [workflow.json, стр. 122](repos/student5/workflow.json#L122), [workflow.json, стр. 229](repos/student5/workflow.json#L229), [docker-compose.yml, стр. 19](repos/student5/docker-compose.yml#L19)
-- student15 — [Is_ar.json, стр. 132](repos/student15/Is_ar.json#L132), [Is_ar.json, стр. 167](repos/student15/Is_ar.json#L167), [docker-compose.yml, стр. 19](repos/student15/docker-compose.yml#L19)
+- student5 — [workflow.json, стр. 122](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L122), [workflow.json, стр. 229](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/workflow.json#L229), [docker-compose.yml, стр. 19](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L19)
+- student15 — [Is_ar.json, стр. 132](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L132), [Is_ar.json, стр. 167](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/Is_ar.json#L167), [docker-compose.yml, стр. 19](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L19)
 
 ### Случай N
 
@@ -131,7 +131,7 @@ const formatValue = val => {
 
 У 25 сходство Docker Compose с остальными составляет 91–93% по токенам. В основном совпадает инфраструктура n8n и PostgreSQL. У 25 иной механизм синхронизации через единый запрос WITH incoming. Связь 25 с остальными слаба.
 
-- student25 — [docker-compose.yml, стр. 19](repos/student25/docker-compose.yml#L19), [workflow.json, стр. 112](repos/student25/workflow.json#L112)
-- student5 — [docker-compose.yml, стр. 19](repos/student5/docker-compose.yml#L19)
-- student15 — [docker-compose.yml, стр. 19](repos/student15/docker-compose.yml#L19)
-- student24 — [docker-compose.yml, стр. 19](repos/student24/docker-compose.yml#L19)
+- student25 — [docker-compose.yml, стр. 19](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/docker-compose.yml#L19), [workflow.json, стр. 112](https://github.com/mmagistra/integration/blob/4a8e36936f9ade0caf6ac7280da9a97a121b0bd7/workflow.json#L112)
+- student5 — [docker-compose.yml, стр. 19](https://github.com/nadia-bikbaeva/integration-n/blob/f702dc11eaf62860a69294d251ed1ccb4925e6d3/docker-compose.yml#L19)
+- student15 — [docker-compose.yml, стр. 19](https://github.com/Rinaze/IS/blob/2c7358361419bb50086555defb095bd679420266/docker-compose.yml#L19)
+- student24 — [docker-compose.yml, стр. 19](https://github.com/frontmany/Integration/blob/e7a33000edd55e417f3f466daf179a9bad438646/docker-compose.yml#L19)

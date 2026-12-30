@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/Multigeny/system-integration/tree/5736aa1369df31e76154f34f02ed038ec339979d) · [Исходники](repos/student14/) · `5736aa1369df`
+[Версия на GitHub](https://github.com/Multigeny/system-integration/tree/5736aa1369df31e76154f34f02ed038ec339979d) · `5736aa1369df`
 
 ## Как проходит синхронизация
 
@@ -16,11 +16,11 @@ n8n получает страницы CMS и вызывает merge_spares в Po
 
 ## Где проверить в коде
 
-- `schema.sql` — [19](repos/student14/sql/schema.sql#L19) · [44](repos/student14/sql/schema.sql#L44)
-- `report.sql` — [1](repos/student14/sql/report.sql#L1) · [6](repos/student14/sql/report.sql#L6)
-- `run.py` — [170](repos/student14/run.py#L170) · [176](repos/student14/run.py#L176) · [182](repos/student14/run.py#L182)
-- `workflows/submit.json` — [Получить токен](repos/student14/workflows/submit.json#L17), [Прочитать CSV](repos/student14/workflows/submit.json#L55), [Передать CSV](repos/student14/workflows/submit.json#L72)
-- `workflows/sync.json` — [Страницы CMS](repos/student14/workflows/sync.json#L17), [Обновить историю](repos/student14/workflows/sync.json#L91)
+- `schema.sql` — [19](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/sql/schema.sql#L19) · [44](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/sql/schema.sql#L44)
+- `report.sql` — [1](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/sql/report.sql#L1) · [6](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/sql/report.sql#L6)
+- `run.py` — [170](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/run.py#L170) · [176](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/run.py#L176) · [182](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/run.py#L182)
+- `workflows/submit.json` — [Получить токен](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/workflows/submit.json#L17), [Прочитать CSV](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/workflows/submit.json#L55), [Передать CSV](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/workflows/submit.json#L72)
+- `workflows/sync.json` — [Страницы CMS](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/workflows/sync.json#L17), [Обновить историю](https://github.com/Multigeny/system-integration/blob/5736aa1369df31e76154f34f02ed038ec339979d/workflows/sync.json#L91)
 
 ## Сходство с другими работами
 

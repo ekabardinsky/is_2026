@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 5 · Итог — 5**
 
-[Версия на GitHub](https://github.com/Shiramary1/intergration/tree/07fc5978e76784bd11e66ab7be120e3d1bf365bd) · [Исходники](repos/student37/) · `07fc5978e767`
+[Версия на GitHub](https://github.com/Shiramary1/intergration/tree/07fc5978e76784bd11e66ab7be120e3d1bf365bd) · `07fc5978e767`
 
 ## Как проходит синхронизация
 
@@ -16,9 +16,9 @@
 
 ## Где проверить в коде
 
-- `history.mjs` — [50](repos/student37/tests/history.mjs#L50) · [52](repos/student37/tests/history.mjs#L52) · [55](repos/student37/tests/history.mjs#L55)
-- `workflows/CourseReport0001.json` — [Прочитать историю из PostgreSQL](repos/student37/workflows/CourseReport0001.json#L17), [Собрать CSV без заголовка](repos/student37/workflows/CourseReport0001.json#L38), [Получить токен отчётности](repos/student37/workflows/CourseReport0001.json#L51), [Отправить CSV и получить результат](repos/student37/workflows/CourseReport0001.json#L76)
-- `workflows/CourseSync000001.json` — [Прочитать все страницы CMS](repos/student37/workflows/CourseSync000001.json#L17), [Проверить детали и собрать записи](repos/student37/workflows/CourseSync000001.json#L79), [Добавить и обновить детали](repos/student37/workflows/CourseSync000001.json#L92)
+- `history.mjs` — [50](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/tests/history.mjs#L50) · [52](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/tests/history.mjs#L52) · [55](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/tests/history.mjs#L55)
+- `workflows/CourseReport0001.json` — [Прочитать историю из PostgreSQL](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseReport0001.json#L17), [Собрать CSV без заголовка](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseReport0001.json#L38), [Получить токен отчётности](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseReport0001.json#L51), [Отправить CSV и получить результат](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseReport0001.json#L76)
+- `workflows/CourseSync000001.json` — [Прочитать все страницы CMS](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseSync000001.json#L17), [Проверить детали и собрать записи](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseSync000001.json#L79), [Добавить и обновить детали](https://github.com/Shiramary1/intergration/blob/07fc5978e76784bd11e66ab7be120e3d1bf365bd/workflows/CourseSync000001.json#L92)
 
 ## Сходство с другими работами
 

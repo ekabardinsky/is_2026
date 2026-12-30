@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 5 · Итог — 5**
 
-[Версия на GitHub](https://github.com/kseniakornienko/cms-spares-integration/tree/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a) · [Исходники](repos/student18/) · `1eaf54ee4c9f`
+[Версия на GitHub](https://github.com/kseniakornienko/cms-spares-integration/tree/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a) · `1eaf54ee4c9f`
 
 ## Как проходит синхронизация
 
@@ -16,7 +16,7 @@ n8n получает страницы CMS, обновляет SQLite по spareC
 
 ## Где проверить в коде
 
-- `Синхронизация CMS (Корниенко).json` — [Получение деталей из CMS](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L15), [Сохранение деталей в SQLite](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L59), [Получение истории из SQLite](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L86), [Формирование CSV](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L113), [Получение токена Report API](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L126), [Отправка CSV-отчёта](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L144)
+- `Синхронизация CMS (Корниенко).json` — [Получение деталей из CMS](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L15), [Сохранение деталей в SQLite](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L59), [Получение истории из SQLite](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L86), [Формирование CSV](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L113), [Получение токена Report API](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L126), [Отправка CSV-отчёта](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L144)
 
 ## Сходство с другими работами
 
@@ -28,5 +28,5 @@ n8n получает страницы CMS, обновляет SQLite по spareC
 
 Тела escapeCsv и escapeCsvValue идентичны без пробелов, 145 символов. Оба решения обходят список полей при формировании строк. У 18 SQLite и единый процесс, у 29 PostgreSQL и два процесса. Короткий типовой алгоритм слабо указывает на заимствование.
 
-- student18 — [Синхронизация CMS (Корниенко).json, стр. 115](repos/student18/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L115)
-- student29 — [Historical Spare Parts Export.json, стр. 38](repos/student29/workflows/Historical%20Spare%20Parts%20Export.json#L38)
+- student18 — [Синхронизация CMS (Корниенко).json, стр. 115](https://github.com/kseniakornienko/cms-spares-integration/blob/1eaf54ee4c9f4d153b29cb8d847800addf26ca7a/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20CMS%20%28%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%29.json#L115)
+- student29 — [Historical Spare Parts Export.json, стр. 38](https://github.com/yaanabi/integration-lab/blob/1cba442d6be899b64f31494649bae617471b4aeb/workflows/Historical%20Spare%20Parts%20Export.json#L38)

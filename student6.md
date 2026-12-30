@@ -4,7 +4,7 @@
 
 **Оценка за задание — 5 · Проверка кода — 4 · Итог — 4**
 
-[Версия на GitHub](https://github.com/miwens/integration/tree/647a621184865edc2c9bef798052ba9dfcc86512) · [Исходники](repos/student6/) · `647a62118486`
+[Версия на GitHub](https://github.com/miwens/integration/tree/647a621184865edc2c9bef798052ba9dfcc86512) · `647a62118486`
 
 ## Как проходит синхронизация
 
@@ -16,8 +16,8 @@ Camel запускает обработчики по Quartz. Запись и ч�
 
 ## Где проверить в коде
 
-- `CmsSyncRoute.java` — [37](repos/student6/src/main/java/ru/yana/integration/CmsSyncRoute.java#L37) · [52](repos/student6/src/main/java/ru/yana/integration/CmsSyncRoute.java#L52) · [108](repos/student6/src/main/java/ru/yana/integration/CmsSyncRoute.java#L108) · [136](repos/student6/src/main/java/ru/yana/integration/CmsSyncRoute.java#L136)
-- `ReportRoute.java` — [33](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L33) · [44](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L44) · [66](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L66)
+- `CmsSyncRoute.java` — [37](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/CmsSyncRoute.java#L37) · [52](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/CmsSyncRoute.java#L52) · [108](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/CmsSyncRoute.java#L108) · [136](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/CmsSyncRoute.java#L136)
+- `ReportRoute.java` — [33](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L33) · [44](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L44) · [66](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L66)
 
 ## Сходство с другими работами
 
@@ -29,5 +29,5 @@ Camel запускает обработчики по Quartz. Запись и ч�
 
 В ReportRoute.java есть непрерывный совпадающий фрагмент из 158 токенов, включая сборку полей CSV. Похожи выборка истории и экранирование. Отличаются работа с датой, транспорт отправки и входящий маршрут. У 7 запись через Camel SQL, у 6 через JdbcTemplate. Порядок колонок задан API.
 
-- student6 — [ReportRoute.java, стр. 44](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student6/src/main/java/ru/yana/integration/ReportRoute.java#L73)
-- student7 — [ReportRoute.java, стр. 44](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](repos/student7/src/main/java/ru/student7/integration/ReportRoute.java#L73)
+- student6 — [ReportRoute.java, стр. 44](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/miwens/integration/blob/647a621184865edc2c9bef798052ba9dfcc86512/src/main/java/ru/yana/integration/ReportRoute.java#L73)
+- student7 — [ReportRoute.java, стр. 44](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L44), [ReportRoute.java, стр. 73](https://github.com/llisitss/integration/blob/603eb33db021c7a1508f79ed4e0db29df113bc9a/src/main/java/ru/student7/integration/ReportRoute.java#L73)
