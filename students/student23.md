@@ -2,7 +2,7 @@
 
 [Ведомость](../students.md) · [Критерии](../students.md#критерии)
 
-**Оценка за задание — 5 · Проверка кода — 4 · Итог — 2**
+**Оценка за задание — 5 · Проверка кода — 4 · Итог — 3**
 
 [Версия на GitHub](https://github.com/Igor228717/Integracia/tree/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782) · `d67acf3b9ec6`
 
@@ -20,7 +20,7 @@
 - `Inventory.java` — [27](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L27) · [51](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L51) · [78](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/Inventory.java#L78)
 - `CourseApi.java` — [49](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/CourseApi.java#L49) · [72](https://github.com/Igor228717/Integracia/blob/d67acf3b9ec6d1a1d8b4d6345c93fa5cde50b782/src/main/java/course/stock/CourseApi.java#L72)
 
-**Итоговая оценка снижена до 2 по решению преподавателя за полное совпадение кода в случаях A и B. Оценка реализации остаётся 4.**
+**По решению преподавателя итоговая оценка в порядке исключения — 3. Отметка о плагиате в случаях A и B сохранена.**
 
 ## Сходство с другими работами
 
@@ -30,7 +30,7 @@
 
 **99% · Полное совпадение кода** · [23](student23.md), [26](student26.md), [27](student27.md)
 
-**Самая ранняя версия в группе — у Кирилла Мощенко (student27).** В случаях A и B отметка о плагиате у него снята. Итог Мощенко — 4, Маметова и Морозова — 2.
+**Самая ранняя версия в группе — у Кирилла Мощенко (student27).** В случаях A и B отметка о плагиате у него снята. Итог Мощенко — 4, Маметова — 3, Морозова — 2.
 
 9 декабря 2026 года в 08:20 UTC в [первом коммите Мощенко](https://github.com/sshvch/stock-bridge-camel-student27/commit/ce04237d3) уже были все пять Java-файлов. В 09:21 UTC [Маметов добавил](https://github.com/Igor228717/Integracia/commit/2de07e5e9) те же пять файлов без изменений. [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1) 16 декабря.
 
@@ -46,7 +46,7 @@
 
 **99% · Совпадение исходной версии** · [9](student9.md), [23](student23.md), [26](student26.md), [27](student27.md)
 
-**Самая ранняя версия общего кода — у Кирилла Мощенко (student27), 9 декабря.** Подробная хронология приведена в [случае A](../plagiarism.md#a). У Мощенко отметка снята, итог — 4. У Егорова, Маметова и Морозова итог — 2.
+**Самая ранняя версия общего кода — у Кирилла Мощенко (student27), 9 декабря.** Подробная хронология приведена в [случае A](../plagiarism.md#a). У Мощенко отметка снята, итог — 4. У Егорова и Морозова итог — 2, у Маметова — 3.
 
 16 декабря в 15:53 UTC [Морозов добавил проект](https://github.com/johncaston1k/IntegrationStudent26/commit/a46ae78f1). В 16:54 UTC [Егоров загрузил](https://github.com/patrioooot/system-integration/commit/8970abbf8) побайтно совпадающие пять Java-файлов, Dockerfile, compose.yaml и pom.xml. [24 декабря](https://github.com/patrioooot/system-integration/commit/90e05294a) Егоров добавил восстановление данных. Ниже сопоставлены итоговые версии.
 
